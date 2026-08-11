@@ -1,0 +1,19 @@
+{
+  "item.nanocoin.debit_card": "Debitní Karta",
+  "item.nanocoin.money1": "$1 Mince",
+  "item.nanocoin.money2": "$2 Mince",
+  "item.nanocoin.money5": "$5 Mince",
+  "item.nanocoin.money10": "$10 Mince",
+  "item.nanocoin.money20": "$20 Mince",
+  "item.nanocoin.money50": "$50 Mince",
+  "item.nanocoin.money100": "$100 Mince",
+  "item.nanocoin.money200": "$200 Mince",
+  "item.nanocoin.money500": "$500 Mince",
+  "item.nanocoin.money1000": "$1,000 Bankovka",
+  "item.nanocoin.money2000": "$2,000 Bankovka",
+  "item.nanocoin.money5000": "$5,000 Bankovka",
+  "item.nanocoin.money10000": "$10,000 Bankovka",
+  "item.nanocoin.money20000": "$20,000 Bankovka",
+  "item.nanocoin.money50000": "$50,000 Bankovka",
+  "item.nanocoin.money100000": "$100,000 Bankovka"
+}
