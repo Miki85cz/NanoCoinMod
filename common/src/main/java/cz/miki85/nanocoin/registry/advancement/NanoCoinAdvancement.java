@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry.advancement;
+package cz.miki85.nanocoin.registry.advancement;
 
 import com.simibubi.create.foundation.utility.Components;
 import com.tterrag.registrate.util.entry.ItemProviderEntry;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.registry.NanoCoinAdvancements;
-import dev.ithundxr.createnumismatics.registry.NanoCoinTriggers;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinAdvancements;
+import cz.miki85.nanocoin.registry.NanoCoinTriggers;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.CriterionTriggerInstance;
 import net.minecraft.advancements.FrameType;

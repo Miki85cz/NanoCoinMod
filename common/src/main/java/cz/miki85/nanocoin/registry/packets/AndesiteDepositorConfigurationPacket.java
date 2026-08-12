@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.depositor.AndesiteDepositorBlockEntity;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.depositor.AndesiteDepositorBlockEntity;
 import net.minecraft.network.FriendlyByteBuf;
 
 public class AndesiteDepositorConfigurationPacket extends BlockEntityConfigurationPacket<AndesiteDepositorBlockEntity> {

@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader;
+package cz.miki85.nanocoin.multiloader;
 
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.compat.Mods;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.compat.Mods;
+import cz.miki85.nanocoin.util.TextUtils;
 import org.jetbrains.annotations.ApiStatus.Internal;
 
 import java.util.Locale;

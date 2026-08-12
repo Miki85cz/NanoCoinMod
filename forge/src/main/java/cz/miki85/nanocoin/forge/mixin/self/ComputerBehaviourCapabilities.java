@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin.self;
+package cz.miki85.nanocoin.forge.mixin.self;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import dan200.computercraft.api.peripheral.IPeripheral;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.ComputerBehaviour;
+import cz.miki85.nanocoin.compat.computercraft.implementation.ComputerBehaviour;
 import net.minecraftforge.common.capabilities.Capability;
 import net.minecraftforge.common.capabilities.CapabilityManager;
 import net.minecraftforge.common.capabilities.CapabilityToken;

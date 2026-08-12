@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.block;
+package cz.miki85.nanocoin.base.block;
 
 /**
  * Blocks that implement this interface will show their goggle overlay even if a player is not wearing goggles.

@@ -16,22 +16,22 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.depositor;
+package cz.miki85.nanocoin.content.depositor;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
 import com.simibubi.create.foundation.utility.Lang;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListMenu;
-import dev.ithundxr.createnanocoin.content.coins.MergingCoinBag;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
-import dev.ithundxr.createnanocoin.registry.NanoCoinMenuTypes;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListMenu;
+import cz.miki85.nanocoin.content.coins.MergingCoinBag;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinMenuTypes;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;

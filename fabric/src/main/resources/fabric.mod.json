@@ -8,23 +8,23 @@
     "IThundxr", "Violet", "Pink", "Slimeist", "Razziel"
   ],
   "contact": {
-    "sources": "https://github.com/Layers-of-Railways/CreateNanoCoin"
+    "sources": "https://github.com/Layers-of-Railways/nanocoin"
   },
   "license": "LGPL",
   "icon": "assets/nanocoin/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.ithundxr.createnanocoin.fabric.NanoCoinImpl"
+      "cz.miki85.nanocoin.fabric.NanoCoinImpl"
     ],
     "client": [
-      "dev.ithundxr.createnanocoin.fabric.NanoCoinClientImpl"
+      "cz.miki85.nanocoin.fabric.NanoCoinClientImpl"
     ],
     "fabric-datagen": [
-      "dev.ithundxr.createnanocoin.fabric.NanoCoinDataFabric"
+      "cz.miki85.nanocoin.fabric.NanoCoinDataFabric"
     ],
     "emi": [
-      "dev.ithundxr.createnanocoin.compat.emi.fabric.NanoCoinEmiPlugin"
+      "cz.miki85.nanocoin.compat.emi.fabric.NanoCoinEmiPlugin"
     ]
   },
   "mixins": [

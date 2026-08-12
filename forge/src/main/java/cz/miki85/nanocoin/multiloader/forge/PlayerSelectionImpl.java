@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader.forge;
+package cz.miki85.nanocoin.multiloader.forge;
 
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.protocol.Packet;

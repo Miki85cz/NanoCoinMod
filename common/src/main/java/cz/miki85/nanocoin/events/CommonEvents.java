@@ -16,19 +16,19 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events;
+package cz.miki85.nanocoin.events;
 
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.annotation.event.MultiLoaderEvent;
-import dev.ithundxr.createnanocoin.base.block.ConditionalBreak;
-import dev.ithundxr.createnanocoin.base.block.NotifyFailedBreak;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.TrustedBlock;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlock;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.BankAccountLabelPacket;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.annotation.event.MultiLoaderEvent;
+import cz.miki85.nanocoin.base.block.ConditionalBreak;
+import cz.miki85.nanocoin.base.block.NotifyFailedBreak;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.TrustedBlock;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.content.vendor.VendorBlock;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.BankAccountLabelPacket;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;

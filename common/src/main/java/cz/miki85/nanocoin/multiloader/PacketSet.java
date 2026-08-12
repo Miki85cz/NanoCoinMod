@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader;
+package cz.miki85.nanocoin.multiloader;
 
 import com.simibubi.create.foundation.networking.SimplePacketBase;
 import com.simibubi.create.foundation.utility.Components;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
 import io.netty.buffer.Unpooled;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;

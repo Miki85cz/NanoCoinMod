@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.client.rendering;
+package cz.miki85.nanocoin.base.client.rendering;
 
 import net.minecraft.world.item.ItemStack;
 

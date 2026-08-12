@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.util;
+package cz.miki85.nanocoin.util;
 
 import java.lang.invoke.MethodHandles;
 

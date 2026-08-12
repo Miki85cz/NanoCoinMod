@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.base.data.recipe;
+package cz.miki85.nanocoin.base.data.recipe;
 
 import com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeBuilder;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnumismatics.NanoCoin;
+import cz.miki85.nanocoin.NanoCoin;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeProvider;

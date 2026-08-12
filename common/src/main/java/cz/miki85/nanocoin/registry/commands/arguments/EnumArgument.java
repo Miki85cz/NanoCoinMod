@@ -2,7 +2,7 @@
  * Copyright (c) Forge Development LLC and contributors
  * SPDX-License-Identifier: LGPL-2.1-only
  */
-package dev.ithundxr.createnanocoin.registry.commands.arguments;
+package cz.miki85.nanocoin.registry.commands.arguments;
 
 import com.google.gson.JsonObject;
 import com.mojang.brigadier.StringReader;

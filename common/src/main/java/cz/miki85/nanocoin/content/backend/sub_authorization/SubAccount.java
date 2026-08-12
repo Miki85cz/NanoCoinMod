@@ -16,15 +16,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend.sub_authorization;
+package cz.miki85.nanocoin.content.backend.sub_authorization;
 
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.*;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListContainer;
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.BankAccountLabelPacket;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.*;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListContainer;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.BankAccountLabelPacket;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.network.FriendlyByteBuf;

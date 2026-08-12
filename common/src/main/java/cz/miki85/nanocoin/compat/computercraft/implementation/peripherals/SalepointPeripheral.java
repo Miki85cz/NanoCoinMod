@@ -16,27 +16,27 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals;
+package cz.miki85.nanocoin.compat.computercraft.implementation.peripherals;
 
 import com.simibubi.create.compat.computercraft.implementation.peripherals.SyncedPeripheral;
 import com.simibubi.create.foundation.utility.Components;
 import dan200.computercraft.api.lua.LuaException;
 import dan200.computercraft.api.lua.LuaFunction;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.*;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlockEntity;
-import dev.ithundxr.createnanocoin.content.salepoint.Transaction;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.*;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockEntity;
+import cz.miki85.nanocoin.content.salepoint.Transaction;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
 import net.minecraft.network.chat.Component;
 
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
-import static dev.ithundxr.createnanocoin.content.backend.Coin.getCoinFromName;
-import static dev.ithundxr.createnanocoin.content.backend.Coin.getCoinsFromSpurAmount;
+import static cz.miki85.nanocoin.content.backend.Coin.getCoinFromName;
+import static cz.miki85.nanocoin.content.backend.Coin.getCoinsFromSpurAmount;
 
 public class SalepointPeripheral extends SyncedPeripheral<SalepointBlockEntity> {
     public SalepointPeripheral(SalepointBlockEntity blockEntity) {

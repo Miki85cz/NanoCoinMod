@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.coins;
+package cz.miki85.nanocoin.content.coins;
 
 import com.google.common.collect.ImmutableMap;
 import com.simibubi.create.foundation.utility.Components;
 import com.tterrag.registrate.util.nullness.NonNullFunction;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;

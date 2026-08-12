@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation;
+package cz.miki85.nanocoin.compat.computercraft.implementation;
 
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.Map;

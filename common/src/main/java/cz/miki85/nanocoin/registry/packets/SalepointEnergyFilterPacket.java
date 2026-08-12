@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointConfigMenu;
-import dev.ithundxr.createnanocoin.content.salepoint.states.EnergySalepointState;
-import dev.ithundxr.createnanocoin.content.salepoint.types.Energy;
-import dev.ithundxr.createnanocoin.multiloader.C2SPacket;
+import cz.miki85.nanocoin.content.salepoint.SalepointConfigMenu;
+import cz.miki85.nanocoin.content.salepoint.states.EnergySalepointState;
+import cz.miki85.nanocoin.content.salepoint.types.Energy;
+import cz.miki85.nanocoin.multiloader.C2SPacket;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 

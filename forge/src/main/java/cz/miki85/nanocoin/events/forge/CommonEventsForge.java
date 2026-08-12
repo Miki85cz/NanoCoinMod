@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events.forge;
+package cz.miki85.nanocoin.events.forge;
 
-import dev.ithundxr.createnanocoin.events.CommonEvents;
+import cz.miki85.nanocoin.events.CommonEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionResult;
 import net.minecraftforge.event.entity.player.PlayerEvent;

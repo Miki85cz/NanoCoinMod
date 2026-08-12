@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation;
+package cz.miki85.nanocoin.compat.computercraft.implementation;
 
 import dev.architectury.injectables.annotations.ExpectPlatform;
 

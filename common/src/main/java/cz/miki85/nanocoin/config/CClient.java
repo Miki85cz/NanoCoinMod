@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.config;
+package cz.miki85.nanocoin.config;
 
 import com.simibubi.create.foundation.config.ConfigBase;
 

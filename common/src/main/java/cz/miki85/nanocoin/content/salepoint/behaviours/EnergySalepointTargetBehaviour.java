@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.behaviours;
+package cz.miki85.nanocoin.content.salepoint.behaviours;
 
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
-import dev.ithundxr.createnanocoin.content.salepoint.states.SalepointTypes;
-import dev.ithundxr.createnanocoin.content.salepoint.types.Energy;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.content.salepoint.states.SalepointTypes;
+import cz.miki85.nanocoin.content.salepoint.types.Energy;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 

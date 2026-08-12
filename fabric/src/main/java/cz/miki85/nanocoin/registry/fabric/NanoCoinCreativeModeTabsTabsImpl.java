@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry.fabric;
+package cz.miki85.nanocoin.registry.fabric;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs;
 
 public class NanoCoinCreativeModeTabsTabsImpl {
     public static void use(NanoCoinCreativeModeTabs.Tabs tab) {

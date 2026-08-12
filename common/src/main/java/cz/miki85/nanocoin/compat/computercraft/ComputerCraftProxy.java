@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft;
+package cz.miki85.nanocoin.compat.computercraft;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.compat.computercraft.FallbackComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.compat.Mods;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.ActualComputerCraftProxy;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.Details;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.compat.Mods;
+import cz.miki85.nanocoin.compat.computercraft.implementation.ActualComputerCraftProxy;
+import cz.miki85.nanocoin.compat.computercraft.implementation.Details;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.Map;

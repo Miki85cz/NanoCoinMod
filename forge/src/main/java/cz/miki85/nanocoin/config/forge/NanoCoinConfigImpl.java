@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.config.forge;
+package cz.miki85.nanocoin.config.forge;
 
 import com.simibubi.create.foundation.config.ConfigBase;
-import dev.ithundxr.createnumismatics.config.NanoCoinConfig;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;

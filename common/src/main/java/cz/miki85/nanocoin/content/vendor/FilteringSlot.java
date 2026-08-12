@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.vendor;
+package cz.miki85.nanocoin.content.vendor;
 
 import net.minecraft.world.Container;
 import net.minecraft.world.inventory.Slot;

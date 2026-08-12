@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.widgets;
+package cz.miki85.nanocoin.content.salepoint.widgets;
 
 import com.mojang.blaze3d.platform.Lighting;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -25,12 +25,12 @@ import com.simibubi.create.foundation.gui.ILightingSettings;
 import com.simibubi.create.foundation.gui.widget.AbstractSimiWidget;
 import com.simibubi.create.foundation.utility.Components;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.base.client.rendering.ISalepointStateUpdatingWidget;
-import dev.ithundxr.createnanocoin.content.salepoint.states.FluidSalepointState;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.registry.NanoCoinGuiTextures;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.base.client.rendering.ISalepointStateUpdatingWidget;
+import cz.miki85.nanocoin.content.salepoint.states.FluidSalepointState;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.registry.NanoCoinGuiTextures;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.gui.GuiGraphics;

@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.forge;
+package cz.miki85.nanocoin.compat.computercraft.implementation.forge;
 
 import dan200.computercraft.api.detail.ForgeDetailRegistries;
 import dan200.computercraft.api.detail.VanillaDetailRegistries;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.Map;

@@ -16,21 +16,21 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.states;
+package cz.miki85.nanocoin.content.salepoint.states;
 
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Lang;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlockEntity;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.IFilteringSalepointBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.widgets.SalepointFluidConfigWidget;
-import dev.ithundxr.createnanocoin.content.salepoint.widgets.SalepointFluidDisplayWidget;
-import dev.ithundxr.createnanocoin.multiloader.fluid.FluidUnits;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockEntity;
+import cz.miki85.nanocoin.content.salepoint.behaviours.IFilteringSalepointBehaviour;
+import cz.miki85.nanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.widgets.SalepointFluidConfigWidget;
+import cz.miki85.nanocoin.content.salepoint.widgets.SalepointFluidDisplayWidget;
+import cz.miki85.nanocoin.multiloader.fluid.FluidUnits;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.ChatFormatting;

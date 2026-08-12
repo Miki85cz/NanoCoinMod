@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets.sub_account;
+package cz.miki85.nanocoin.registry.packets.sub_account;
 
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.bank.SubAccountListScreen;
-import dev.ithundxr.createnanocoin.multiloader.S2CPacket;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.bank.SubAccountListScreen;
+import cz.miki85.nanocoin.multiloader.S2CPacket;
 import io.netty.buffer.Unpooled;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.FriendlyByteBuf;

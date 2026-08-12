@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.foundation.ponder.PonderRegistrationHelper;
-import dev.ithundxr.createnumismatics.NanoCoin;
+import cz.miki85.nanocoin.NanoCoin;
 
 public class NanoCoinPonderIndex {
     static final PonderRegistrationHelper HELPER = new PonderRegistrationHelper(NanoCoin.MOD_ID);

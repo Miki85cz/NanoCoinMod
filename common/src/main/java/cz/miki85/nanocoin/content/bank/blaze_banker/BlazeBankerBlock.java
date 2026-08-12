@@ -16,15 +16,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank.blaze_banker;
+package cz.miki85.nanocoin.content.bank.blaze_banker;
 
 import com.simibubi.create.AllShapes;
 import com.simibubi.create.content.equipment.wrench.IWrenchable;
 import com.simibubi.create.foundation.block.IBE;
-import dev.ithundxr.createnanocoin.base.block.ConditionalBreak;
-import dev.ithundxr.createnanocoin.base.block.NotifyFailedBreak;
-import dev.ithundxr.createnanocoin.content.backend.TrustedBlock;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlockEntities;
+import cz.miki85.nanocoin.base.block.ConditionalBreak;
+import cz.miki85.nanocoin.base.block.NotifyFailedBreak;
+import cz.miki85.nanocoin.content.backend.TrustedBlock;
+import cz.miki85.nanocoin.registry.NanoCoinBlockEntities;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.core.BlockPos;

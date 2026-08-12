@@ -8,9 +8,9 @@ mod_version:
 buttons:
   fabric:
     style: link
-    url: https://maven.ithundxr.dev/snapshots/dev/ithundxr/createnanocoin/CreateNanoCoin-fabric-${minecraft_version}/${mod_version}+fabric-mc${minecraft_version}/CreateNanoCoin-fabric-${minecraft_version}-${mod_version}+fabric-mc${minecraft_version}.jar
+    url: https://maven.ithundxr.dev/snapshots/dev/ithundxr/nanocoin/nanocoin-fabric-${minecraft_version}/${mod_version}+fabric-mc${minecraft_version}/nanocoin-fabric-${minecraft_version}-${mod_version}+fabric-mc${minecraft_version}.jar
     label: Fabric
   forge:
     style: link
-    url: https://maven.ithundxr.dev/snapshots/dev/ithundxr/createnanocoin/CreateNanoCoin-forge-${minecraft_version}/${mod_version}+forge-mc${minecraft_version}/CreateNanoCoin-forge-${minecraft_version}-${mod_version}+forge-mc${minecraft_version}.jar
+    url: https://maven.ithundxr.dev/snapshots/dev/ithundxr/nanocoin/nanocoin-forge-${minecraft_version}/${mod_version}+forge-mc${minecraft_version}/nanocoin-forge-${minecraft_version}-${mod_version}+forge-mc${minecraft_version}.jar
     label: Forge

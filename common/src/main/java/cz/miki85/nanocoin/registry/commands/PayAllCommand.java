@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.commands;
+package cz.miki85.nanocoin.registry.commands;
 
 import com.mojang.brigadier.builder.ArgumentBuilder;
 import com.mojang.brigadier.context.CommandContext;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount.Type;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.registry.commands.arguments.EnumArgument;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.BankAccount.Type;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.registry.commands.arguments.EnumArgument;
 import net.minecraft.commands.CommandSourceStack;
 
 import java.util.Set;

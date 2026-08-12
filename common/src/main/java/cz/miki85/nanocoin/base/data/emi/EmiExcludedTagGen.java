@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.data.emi;
+package cz.miki85.nanocoin.base.data.emi;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import dev.ithundxr.createnanocoin.multiloader.CommonTag;
-import dev.ithundxr.createnanocoin.multiloader.CommonTags;
+import cz.miki85.nanocoin.multiloader.CommonTag;
+import cz.miki85.nanocoin.multiloader.CommonTags;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;

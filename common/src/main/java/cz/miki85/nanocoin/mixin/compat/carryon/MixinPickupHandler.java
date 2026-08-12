@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.mixin.compat.carryon;
+package cz.miki85.nanocoin.mixin.compat.carryon;
 
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.annotation.mixin.ConditionalMixin;
-import dev.ithundxr.createnanocoin.compat.Mods;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.annotation.mixin.ConditionalMixin;
+import cz.miki85.nanocoin.compat.Mods;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.level.ServerPlayer;

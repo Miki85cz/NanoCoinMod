@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.widgets;
+package cz.miki85.nanocoin.content.salepoint.widgets;
 
 import com.simibubi.create.AllKeys;
 import com.simibubi.create.AllSoundEvents;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.content.salepoint.states.EnergySalepointState;
-import dev.ithundxr.createnanocoin.content.salepoint.types.Energy;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.SalepointEnergyFilterPacket;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.content.salepoint.states.EnergySalepointState;
+import cz.miki85.nanocoin.content.salepoint.types.Energy;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.SalepointEnergyFilterPacket;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;

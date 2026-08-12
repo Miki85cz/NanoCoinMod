@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
 public interface IScrollableSlotMenu {
     void scrollSlot(int slotID, double delta, boolean shiftHeld);

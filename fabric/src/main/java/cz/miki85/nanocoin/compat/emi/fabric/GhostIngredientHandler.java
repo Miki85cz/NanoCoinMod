@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.emi.fabric;
+package cz.miki85.nanocoin.compat.emi.fabric;
 
 import com.simibubi.create.AllKeys;
 import com.simibubi.create.foundation.gui.menu.AbstractSimiContainerScreen;
@@ -24,10 +24,10 @@ import com.simibubi.create.foundation.gui.menu.MenuBase;
 import dev.emi.emi.api.EmiDragDropHandler;
 import dev.emi.emi.api.stack.EmiIngredient;
 import dev.emi.emi.api.stack.EmiStack;
-import dev.ithundxr.createnanocoin.content.backend.IGhostItemMenu;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.GhostItemSubmitPacket;
-import dev.ithundxr.createnanocoin.util.ClientCraftingUtils;
+import cz.miki85.nanocoin.content.backend.IGhostItemMenu;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.GhostItemSubmitPacket;
+import cz.miki85.nanocoin.util.ClientCraftingUtils;
 import io.github.fabricators_of_create.porting_lib.mixin.accessors.client.accessor.AbstractContainerScreenAccessor;
 import io.github.fabricators_of_create.porting_lib.transfer.item.ItemHandlerHelper;
 import net.minecraft.MethodsReturnNonnullByDefault;

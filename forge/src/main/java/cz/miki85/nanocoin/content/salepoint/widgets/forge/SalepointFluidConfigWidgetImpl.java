@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.widgets.forge;
+package cz.miki85.nanocoin.content.salepoint.widgets.forge;
 
 import com.simibubi.create.content.fluids.transfer.GenericItemEmptying;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;

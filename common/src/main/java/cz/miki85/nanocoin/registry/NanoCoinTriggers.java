@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
-import dev.ithundxr.createnumismatics.registry.advancement.CriterionTriggerBase;
-import dev.ithundxr.createnumismatics.registry.advancement.SimpleNanoCoinTrigger;
+import cz.miki85.nanocoin.registry.advancement.CriterionTriggerBase;
+import cz.miki85.nanocoin.registry.advancement.SimpleNanoCoinTrigger;
 import net.minecraft.advancements.CriteriaTriggers;
 
 import java.util.LinkedList;

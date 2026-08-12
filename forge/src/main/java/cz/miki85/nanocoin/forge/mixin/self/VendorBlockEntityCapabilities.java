@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin.self;
+package cz.miki85.nanocoin.forge.mixin.self;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.WorldlyContainer;

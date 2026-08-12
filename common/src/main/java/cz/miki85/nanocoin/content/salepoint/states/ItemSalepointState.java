@@ -16,17 +16,17 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.states;
+package cz.miki85.nanocoin.content.salepoint.states;
 
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Lang;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
 import net.minecraft.ChatFormatting;
 import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.core.BlockPos;

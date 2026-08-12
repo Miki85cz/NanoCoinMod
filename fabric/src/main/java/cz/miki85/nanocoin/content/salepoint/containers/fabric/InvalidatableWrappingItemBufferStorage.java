@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.containers.fabric;
+package cz.miki85.nanocoin.content.salepoint.containers.fabric;
 
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
-import dev.ithundxr.createnanocoin.util.ItemUtil;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
+import cz.miki85.nanocoin.util.ItemUtil;
 import net.fabricmc.fabric.api.transfer.v1.item.ItemVariant;
 import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
 import net.fabricmc.fabric.api.transfer.v1.storage.StorageView;

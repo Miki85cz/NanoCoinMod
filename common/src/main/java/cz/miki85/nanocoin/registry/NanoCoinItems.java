@@ -16,20 +16,20 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.simibubi.create.foundation.item.ItemDescription;
 import com.tterrag.registrate.util.entry.ItemEntry;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.base.item.DyedItemList;
-import dev.ithundxr.createnumismatics.content.backend.Coin;
-import dev.ithundxr.createnumismatics.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnumismatics.content.bank.CardItem;
-import dev.ithundxr.createnumismatics.content.bank.IDCardItem;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BankingGuideItem;
-import dev.ithundxr.createnumismatics.content.coins.CoinItem;
-import dev.ithundxr.createnumismatics.util.TextUtils;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.base.item.DyedItemList;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BankingGuideItem;
+import cz.miki85.nanocoin.content.coins.CoinItem;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.core.registries.Registries;
 
 import java.util.EnumMap;

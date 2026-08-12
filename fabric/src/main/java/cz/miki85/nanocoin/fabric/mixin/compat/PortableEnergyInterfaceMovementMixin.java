@@ -16,15 +16,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.fabric.mixin.compat;
+package cz.miki85.nanocoin.fabric.mixin.compat;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.mrh0.createaddition.blocks.portable_energy_interface.PortableEnergyInterfaceMovement;
 import com.simibubi.create.content.contraptions.behaviour.MovementContext;
-import dev.ithundxr.createnanocoin.annotation.mixin.ConditionalMixin;
-import dev.ithundxr.createnanocoin.annotation.mixin.DevMixin;
-import dev.ithundxr.createnanocoin.compat.Mods;
+import cz.miki85.nanocoin.annotation.mixin.ConditionalMixin;
+import cz.miki85.nanocoin.annotation.mixin.DevMixin;
+import cz.miki85.nanocoin.compat.Mods;
 import net.minecraft.core.BlockPos;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

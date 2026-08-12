@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.advancement;
+package cz.miki85.nanocoin.registry.advancement;
 
 import com.google.common.collect.Maps;
-import dev.ithundxr.createnanocoin.NanoCoin;
+import cz.miki85.nanocoin.NanoCoin;
 import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.advancements.CriterionTrigger;
 import net.minecraft.advancements.critereon.AbstractCriterionTriggerInstance;

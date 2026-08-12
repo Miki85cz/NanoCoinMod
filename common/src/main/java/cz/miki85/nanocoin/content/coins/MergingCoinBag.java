@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.coins;
+package cz.miki85.nanocoin.content.coins;
 
 import com.simibubi.create.foundation.utility.Couple;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.registry.NanoCoinItems;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.registry.NanoCoinItems;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.item.ItemStack;
 

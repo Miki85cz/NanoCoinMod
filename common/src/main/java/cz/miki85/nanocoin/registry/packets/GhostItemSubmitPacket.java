@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.content.backend.IGhostItemMenu;
-import dev.ithundxr.createnanocoin.multiloader.C2SPacket;
+import cz.miki85.nanocoin.content.backend.IGhostItemMenu;
+import cz.miki85.nanocoin.multiloader.C2SPacket;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;

@@ -16,18 +16,18 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.vendor;
+package cz.miki85.nanocoin.content.vendor;
 
 import com.simibubi.create.foundation.gui.menu.MenuBase;
-import dev.ithundxr.createnanocoin.content.backend.BigStackSizeContainerSynchronizer;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.backend.IGhostItemMenu;
-import dev.ithundxr.createnanocoin.content.backend.IScrollableSlotMenu;
-import dev.ithundxr.createnanocoin.content.bank.AnyCardSlot;
-import dev.ithundxr.createnanocoin.content.coins.CoinDisplaySlot;
-import dev.ithundxr.createnanocoin.content.coins.CoinItem;
-import dev.ithundxr.createnanocoin.content.coins.SlotDiscreteCoinBag;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.content.backend.BigStackSizeContainerSynchronizer;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.IGhostItemMenu;
+import cz.miki85.nanocoin.content.backend.IScrollableSlotMenu;
+import cz.miki85.nanocoin.content.bank.AnyCardSlot;
+import cz.miki85.nanocoin.content.coins.CoinDisplaySlot;
+import cz.miki85.nanocoin.content.coins.CoinItem;
+import cz.miki85.nanocoin.content.coins.SlotDiscreteCoinBag;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.FriendlyByteBuf;

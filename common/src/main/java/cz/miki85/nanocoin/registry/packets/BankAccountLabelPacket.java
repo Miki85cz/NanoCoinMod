@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.NanoCoinClient;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.multiloader.S2CPacket;
+import cz.miki85.nanocoin.NanoCoinClient;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.multiloader.S2CPacket;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.Minecraft;

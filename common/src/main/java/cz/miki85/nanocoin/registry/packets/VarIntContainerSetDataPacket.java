@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.multiloader.S2CPacket;
+import cz.miki85.nanocoin.multiloader.S2CPacket;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.Minecraft;

@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.states.forge;
+package cz.miki85.nanocoin.content.salepoint.states.forge;
 
 import com.simibubi.create.foundation.fluid.SmartFluidTank;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.forge.InvalidatableWrappingFluidBufferTank;
-import dev.ithundxr.createnanocoin.content.salepoint.states.FluidSalepointState;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
+import cz.miki85.nanocoin.content.salepoint.containers.forge.InvalidatableWrappingFluidBufferTank;
+import cz.miki85.nanocoin.content.salepoint.states.FluidSalepointState;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
 import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;

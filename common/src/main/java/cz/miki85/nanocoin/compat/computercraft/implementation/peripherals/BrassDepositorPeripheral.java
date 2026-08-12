@@ -16,19 +16,19 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals;
+package cz.miki85.nanocoin.compat.computercraft.implementation.peripherals;
 
 import com.simibubi.create.compat.computercraft.implementation.peripherals.SyncedPeripheral;
 import dan200.computercraft.api.lua.LuaException;
 import dan200.computercraft.api.lua.LuaFunction;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.depositor.BrassDepositorBlockEntity;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorBlockEntity;
 
 import java.util.List;
 import java.util.Map;
 
-import static dev.ithundxr.createnanocoin.content.backend.Coin.getCoinFromName;
-import static dev.ithundxr.createnanocoin.content.backend.Coin.getCoinsFromSpurAmount;
+import static cz.miki85.nanocoin.content.backend.Coin.getCoinFromName;
+import static cz.miki85.nanocoin.content.backend.Coin.getCoinsFromSpurAmount;
 
 public class BrassDepositorPeripheral extends SyncedPeripheral<BrassDepositorBlockEntity> {
     public BrassDepositorPeripheral(BrassDepositorBlockEntity blockEntity) {

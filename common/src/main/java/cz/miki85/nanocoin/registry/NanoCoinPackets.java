@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerEditPacket;
-import dev.ithundxr.createnumismatics.content.backend.behaviours.SliderStylePriceConfigurationPacket;
-import dev.ithundxr.createnumismatics.multiloader.PacketSet;
-import dev.ithundxr.createnumismatics.registry.packets.*;
-import dev.ithundxr.createnumismatics.registry.packets.sub_account.*;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerEditPacket;
+import cz.miki85.nanocoin.content.backend.behaviours.SliderStylePriceConfigurationPacket;
+import cz.miki85.nanocoin.multiloader.PacketSet;
+import cz.miki85.nanocoin.registry.packets.*;
+import cz.miki85.nanocoin.registry.packets.sub_account.*;
 
 public class NanoCoinPackets {
     public static final PacketSet PACKETS = PacketSet.builder(NanoCoin.MOD_ID, 6) // increment version on changes

@@ -16,23 +16,23 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.AllBlocks;
 import com.simibubi.create.AllTags;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.simibubi.create.foundation.data.SharedProperties;
 import com.tterrag.registrate.util.entry.BlockEntry;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.base.data.BuilderTransformers;
-import dev.ithundxr.createnumismatics.content.bank.BankTerminalBlock;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerBlock;
-import dev.ithundxr.createnumismatics.content.depositor.AndesiteDepositorBlock;
-import dev.ithundxr.createnumismatics.content.depositor.BrassDepositorBlock;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointBlock;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointBlockItem;
-import dev.ithundxr.createnumismatics.content.vendor.VendorBlock;
-import dev.ithundxr.createnumismatics.multiloader.CommonTags;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.base.data.BuilderTransformers;
+import cz.miki85.nanocoin.content.bank.BankTerminalBlock;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerBlock;
+import cz.miki85.nanocoin.content.depositor.AndesiteDepositorBlock;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorBlock;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlock;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockItem;
+import cz.miki85.nanocoin.content.vendor.VendorBlock;
+import cz.miki85.nanocoin.multiloader.CommonTags;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.Rarity;

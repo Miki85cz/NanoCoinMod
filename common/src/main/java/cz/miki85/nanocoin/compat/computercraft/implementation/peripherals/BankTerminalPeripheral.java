@@ -16,20 +16,20 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals;
+package cz.miki85.nanocoin.compat.computercraft.implementation.peripherals;
 
 import com.simibubi.create.foundation.utility.Components;
 import dan200.computercraft.api.lua.LuaException;
 import dan200.computercraft.api.lua.LuaFunction;
 import dan200.computercraft.api.peripheral.IComputerAccess;
 import dan200.computercraft.api.peripheral.IPeripheral;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.IDeductable;
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.IDeductable;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
 import net.minecraft.network.chat.Component;
 import org.jetbrains.annotations.Nullable;
 

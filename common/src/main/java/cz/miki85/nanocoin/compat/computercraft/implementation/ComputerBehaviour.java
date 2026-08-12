@@ -16,18 +16,18 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation;
+package cz.miki85.nanocoin.compat.computercraft.implementation;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
 import dan200.computercraft.api.peripheral.IPeripheral;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals.BrassDepositorPeripheral;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals.SalepointPeripheral;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals.VendorPeripheral;
-import dev.ithundxr.createnanocoin.content.depositor.BrassDepositorBlockEntity;
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlockEntity;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.compat.computercraft.implementation.peripherals.BrassDepositorPeripheral;
+import cz.miki85.nanocoin.compat.computercraft.implementation.peripherals.SalepointPeripheral;
+import cz.miki85.nanocoin.compat.computercraft.implementation.peripherals.VendorPeripheral;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorBlockEntity;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 

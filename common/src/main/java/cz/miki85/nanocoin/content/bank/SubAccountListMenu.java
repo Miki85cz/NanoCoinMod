@@ -16,19 +16,19 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank;
+package cz.miki85.nanocoin.content.bank;
 
 import com.simibubi.create.foundation.gui.menu.MenuBase;
-import dev.ithundxr.createnanocoin.base.item.DynamicContainer;
-import dev.ithundxr.createnanocoin.base.item.SingleCallbackContainer;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.ItemWritingContainer;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.AuthorizationType;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
-import dev.ithundxr.createnanocoin.registry.packets.sub_account.*;
+import cz.miki85.nanocoin.base.item.DynamicContainer;
+import cz.miki85.nanocoin.base.item.SingleCallbackContainer;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.ItemWritingContainer;
+import cz.miki85.nanocoin.content.backend.sub_authorization.AuthorizationType;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.registry.packets.sub_account.*;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;

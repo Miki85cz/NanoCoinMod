@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.containers.fabric;
+package cz.miki85.nanocoin.content.salepoint.containers.fabric;
 
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableWrappingEnergyBuffer;
-import dev.ithundxr.createnanocoin.content.salepoint.types.EnergyBuffer;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableWrappingEnergyBuffer;
+import cz.miki85.nanocoin.content.salepoint.types.EnergyBuffer;
 import net.fabricmc.fabric.api.transfer.v1.transaction.TransactionContext;
 import net.fabricmc.fabric.api.transfer.v1.transaction.base.SnapshotParticipant;
 import net.minecraft.MethodsReturnNonnullByDefault;

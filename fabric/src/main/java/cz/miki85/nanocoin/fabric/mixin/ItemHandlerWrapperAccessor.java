@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.fabric.mixin;
+package cz.miki85.nanocoin.fabric.mixin;
 
 import com.simibubi.create.foundation.item.ItemHandlerWrapper;
 import net.fabricmc.fabric.api.transfer.v1.item.ItemVariant;

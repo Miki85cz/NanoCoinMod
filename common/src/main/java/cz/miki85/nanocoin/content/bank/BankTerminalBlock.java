@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank;
+package cz.miki85.nanocoin.content.bank;
 
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.registry.NanoCoinShapes;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.registry.NanoCoinShapes;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerPlayer;

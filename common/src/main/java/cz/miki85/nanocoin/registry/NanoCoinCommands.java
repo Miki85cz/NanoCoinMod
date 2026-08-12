@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.tree.CommandNode;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import com.simibubi.create.infrastructure.command.AllCommands;
-import dev.ithundxr.createnumismatics.registry.commands.*;
-import dev.ithundxr.createnumismatics.util.Utils;
+import cz.miki85.nanocoin.registry.commands.*;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.commands.CommandSourceStack;
 
 import java.util.Collections;

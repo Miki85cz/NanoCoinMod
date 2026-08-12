@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint;
+package cz.miki85.nanocoin.content.salepoint;
 
 import com.simibubi.create.AllItems;
 import com.simibubi.create.content.equipment.wrench.IWrenchable;
 import com.simibubi.create.foundation.block.IBE;
-import dev.ithundxr.createnanocoin.base.block.NotifyFailedBreak;
-import dev.ithundxr.createnanocoin.content.backend.TrustedBlock;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlockEntities;
-import dev.ithundxr.createnanocoin.registry.NanoCoinShapes;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.base.block.NotifyFailedBreak;
+import cz.miki85.nanocoin.content.backend.TrustedBlock;
+import cz.miki85.nanocoin.registry.NanoCoinBlockEntities;
+import cz.miki85.nanocoin.registry.NanoCoinShapes;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;

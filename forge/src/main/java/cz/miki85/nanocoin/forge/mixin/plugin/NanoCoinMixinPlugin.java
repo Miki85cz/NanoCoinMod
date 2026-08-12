@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.forge.mixin.plugin;
+package cz.miki85.nanocoin.forge.mixin.plugin;
 
-import dev.ithundxr.createnumismatics.handler.ConditionalMixinHandler;
+import cz.miki85.nanocoin.handler.ConditionalMixinHandler;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;

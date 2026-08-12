@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank.blaze_banker;
+package cz.miki85.nanocoin.content.bank.blaze_banker;
 
-import dev.ithundxr.createnanocoin.registry.packets.BlockEntityConfigurationPacket;
+import cz.miki85.nanocoin.registry.packets.BlockEntityConfigurationPacket;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.FriendlyByteBuf;
 import org.jetbrains.annotations.Nullable;

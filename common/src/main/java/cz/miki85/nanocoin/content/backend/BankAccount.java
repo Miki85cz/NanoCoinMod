@@ -16,24 +16,24 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.NBTHelper;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.content.bank.BankMenu;
-import dev.ithundxr.createnanocoin.content.bank.SubAccountListMenu;
-import dev.ithundxr.createnanocoin.content.coins.LinkedMergingCoinBag;
-import dev.ithundxr.createnanocoin.content.coins.MergingCoinBag;
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
-import dev.ithundxr.createnanocoin.registry.NanoCoinMenuTypes;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.BankAccountLabelPacket;
-import dev.ithundxr.createnanocoin.registry.packets.sub_account.OpenSubAccountsMenuPacket;
-import dev.ithundxr.createnanocoin.util.UsernameUtils;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.content.bank.BankMenu;
+import cz.miki85.nanocoin.content.bank.SubAccountListMenu;
+import cz.miki85.nanocoin.content.coins.LinkedMergingCoinBag;
+import cz.miki85.nanocoin.content.coins.MergingCoinBag;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.registry.NanoCoinMenuTypes;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.BankAccountLabelPacket;
+import cz.miki85.nanocoin.registry.packets.sub_account.OpenSubAccountsMenuPacket;
+import cz.miki85.nanocoin.util.UsernameUtils;
+import cz.miki85.nanocoin.util.Utils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.nbt.CompoundTag;
@@ -53,7 +53,7 @@ import java.util.*;
 import java.util.function.Consumer;
 import java.util.stream.Collectors;
 
-import static dev.ithundxr.createnanocoin.NanoCoin.crashDev;
+import static cz.miki85.nanocoin.NanoCoin.crashDev;
 
 public class BankAccount implements MenuProvider, IDeductable, IAuthorizationChecker {
     public enum Type {

@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.fabric;
+package cz.miki85.nanocoin.fabric;
 
 import com.mojang.brigadier.CommandDispatcher;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.config.fabric.NanoCoinConfigImpl;
-import dev.ithundxr.createnumismatics.events.fabric.CommonEventsFabric;
-import dev.ithundxr.createnumismatics.registry.commands.arguments.EnumArgument;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.config.fabric.NanoCoinConfigImpl;
+import cz.miki85.nanocoin.events.fabric.CommonEventsFabric;
+import cz.miki85.nanocoin.registry.commands.arguments.EnumArgument;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.ArgumentTypeRegistry;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;

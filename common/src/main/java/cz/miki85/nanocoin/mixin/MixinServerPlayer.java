@@ -16,15 +16,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.mixin;
+package cz.miki85.nanocoin.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import dev.ithundxr.createnanocoin.content.bank.BankMenu;
-import dev.ithundxr.createnanocoin.content.bank.VarIntDataContainerSynchronizer;
-import dev.ithundxr.createnanocoin.mixin_interfaces.IAdminModePlayer;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.SetAdminModePacket;
+import cz.miki85.nanocoin.content.bank.BankMenu;
+import cz.miki85.nanocoin.content.bank.VarIntDataContainerSynchronizer;
+import cz.miki85.nanocoin.mixin_interfaces.IAdminModePlayer;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.SetAdminModePacket;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.network.ServerGamePacketListenerImpl;
 import net.minecraft.world.inventory.AbstractContainerMenu;

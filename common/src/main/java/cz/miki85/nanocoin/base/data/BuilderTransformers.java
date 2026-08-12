@@ -16,17 +16,17 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.data;
+package cz.miki85.nanocoin.base.data;
 
 import com.tterrag.registrate.builders.BlockBuilder;
 import com.tterrag.registrate.builders.ItemBuilder;
 import com.tterrag.registrate.util.nullness.NonNullUnaryOperator;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.content.bank.BankTerminalBlock;
-import dev.ithundxr.createnanocoin.content.bank.blaze_banker.BlazeBankerBlock;
-import dev.ithundxr.createnanocoin.content.depositor.AbstractDepositorBlock;
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlock;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlock;
+import cz.miki85.nanocoin.content.bank.BankTerminalBlock;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerBlock;
+import cz.miki85.nanocoin.content.depositor.AbstractDepositorBlock;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlock;
+import cz.miki85.nanocoin.content.vendor.VendorBlock;
 import net.minecraft.world.item.BlockItem;
 
 public class BuilderTransformers {

@@ -22,12 +22,12 @@
  * SOFTWARE.
  */
 
-package dev.ithundxr.createnanocoin.handler;
+package cz.miki85.nanocoin.handler;
 
-import dev.ithundxr.createnanocoin.annotation.mixin.ConditionalMixin;
-import dev.ithundxr.createnanocoin.annotation.mixin.DevMixin;
-import dev.ithundxr.createnanocoin.compat.Mods;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.annotation.mixin.ConditionalMixin;
+import cz.miki85.nanocoin.annotation.mixin.DevMixin;
+import cz.miki85.nanocoin.compat.Mods;
+import cz.miki85.nanocoin.util.Utils;
 import org.objectweb.asm.Type;
 import org.objectweb.asm.tree.AnnotationNode;
 import org.slf4j.Logger;

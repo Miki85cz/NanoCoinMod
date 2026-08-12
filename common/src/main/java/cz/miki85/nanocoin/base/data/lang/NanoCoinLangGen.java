@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.base.data.lang;
+package cz.miki85.nanocoin.base.data.lang;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.simibubi.create.foundation.utility.FilesHelper;
 import com.tterrag.registrate.providers.RegistrateLangProvider;
-import dev.ithundxr.createnumismatics.content.backend.Coin;
-import dev.ithundxr.createnumismatics.content.backend.sub_authorization.AuthorizationType;
-import dev.ithundxr.createnumismatics.registry.NanoCoinAdvancements;
-import dev.ithundxr.createnumismatics.registry.NanoCoinTags;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.sub_authorization.AuthorizationType;
+import cz.miki85.nanocoin.registry.NanoCoinAdvancements;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
 
 import java.util.Map;
 import java.util.function.BiConsumer;

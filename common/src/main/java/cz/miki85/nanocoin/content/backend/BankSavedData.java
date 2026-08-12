@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
 import com.simibubi.create.foundation.utility.NBTHelper;
-import dev.ithundxr.createnanocoin.NanoCoin;
+import cz.miki85.nanocoin.NanoCoin;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.server.MinecraftServer;

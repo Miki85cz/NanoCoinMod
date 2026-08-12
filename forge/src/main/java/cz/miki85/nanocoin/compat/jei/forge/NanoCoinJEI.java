@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.compat.jei.forge;
+package cz.miki85.nanocoin.compat.jei.forge;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointConfigScreen;
-import dev.ithundxr.createnumismatics.content.vendor.VendorScreen;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.salepoint.SalepointConfigScreen;
+import cz.miki85.nanocoin.content.vendor.VendorScreen;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.registration.IGuiHandlerRegistration;

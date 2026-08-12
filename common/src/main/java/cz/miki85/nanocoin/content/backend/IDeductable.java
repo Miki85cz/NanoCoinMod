@@ -16,18 +16,18 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
 import com.mojang.datafixers.util.Either;
 import com.simibubi.create.content.kinetics.deployer.DeployerFakePlayer;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.SubAccount;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem.AuthorizationPair;
-import dev.ithundxr.createnanocoin.content.bank.CardItem;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.SubAccount;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem.AuthorizationPair;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.Nullable;

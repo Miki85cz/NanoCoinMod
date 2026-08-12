@@ -16,20 +16,20 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.fabric;
+package cz.miki85.nanocoin.compat.computercraft.implementation.fabric;
 
 import com.google.common.collect.ImmutableMap;
 import dan200.computercraft.api.detail.VanillaDetailRegistries;
 import dan200.computercraft.api.peripheral.PeripheralLookup;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.ComputerBehaviour;
-import dev.ithundxr.createnanocoin.compat.computercraft.implementation.peripherals.BankTerminalPeripheral;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnanocoin.content.bank.CardItem;
-import dev.ithundxr.createnanocoin.content.bank.IDCardItem;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.compat.computercraft.implementation.ComputerBehaviour;
+import cz.miki85.nanocoin.compat.computercraft.implementation.peripherals.BankTerminalPeripheral;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.core.registries.Registries;
 import org.jetbrains.annotations.Nullable;
 

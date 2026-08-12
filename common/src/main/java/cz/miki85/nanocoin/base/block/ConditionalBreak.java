@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.block;
+package cz.miki85.nanocoin.base.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;

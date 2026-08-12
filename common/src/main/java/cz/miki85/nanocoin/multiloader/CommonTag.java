@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader;
+package cz.miki85.nanocoin.multiloader;
 
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.base.data.NanoCoinTagGen;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.base.data.NanoCoinTagGen;
 import net.minecraft.core.Registry;
 import net.minecraft.data.tags.TagsProvider.TagAppender;
 import net.minecraft.resources.ResourceKey;

@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader.forge;
+package cz.miki85.nanocoin.multiloader.forge;
 
-import dev.ithundxr.createnanocoin.multiloader.Env;
+import cz.miki85.nanocoin.multiloader.Env;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 import org.jetbrains.annotations.ApiStatus;

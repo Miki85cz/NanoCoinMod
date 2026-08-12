@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank;
+package cz.miki85.nanocoin.content.bank;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.foundation.gui.AllGuiTextures;
@@ -26,11 +26,11 @@ import com.simibubi.create.foundation.gui.menu.AbstractSimiContainerScreen;
 import com.simibubi.create.foundation.gui.widget.IconButton;
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
-import dev.ithundxr.createnanocoin.registry.NanoCoinGuiTextures;
-import dev.ithundxr.createnanocoin.registry.NanoCoinIcons;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinGuiTextures;
+import cz.miki85.nanocoin.registry.NanoCoinIcons;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.network.chat.Component;

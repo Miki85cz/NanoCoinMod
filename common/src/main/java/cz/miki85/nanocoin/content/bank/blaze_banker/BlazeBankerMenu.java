@@ -16,16 +16,16 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank.blaze_banker;
+package cz.miki85.nanocoin.content.bank.blaze_banker;
 
 import com.simibubi.create.foundation.gui.menu.MenuBase;
-import dev.ithundxr.createnanocoin.content.backend.ItemWritingContainer;
-import dev.ithundxr.createnanocoin.content.bank.CardItem;
-import dev.ithundxr.createnanocoin.content.bank.CardSlot;
-import dev.ithundxr.createnanocoin.content.bank.IDCardItem;
-import dev.ithundxr.createnanocoin.content.bank.IDCardSlot.BoundIDCardSlot;
-import dev.ithundxr.createnanocoin.content.coins.CoinItem;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.content.backend.ItemWritingContainer;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.bank.CardSlot;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.content.bank.IDCardSlot.BoundIDCardSlot;
+import cz.miki85.nanocoin.content.coins.CoinItem;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.FriendlyByteBuf;

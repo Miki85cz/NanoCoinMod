@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.implementation.fabric;
+package cz.miki85.nanocoin.compat.computercraft.implementation.fabric;
 
 import dan200.computercraft.api.detail.FabricDetailRegistries;
 import dan200.computercraft.api.detail.VanillaDetailRegistries;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.fabric.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.fabric.MultiloaderFluidStackImpl;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
 import net.fabricmc.fabric.api.transfer.v1.storage.StorageView;
 import net.fabricmc.fabric.api.transfer.v1.transaction.TransactionContext;

@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.computercraft.fabric;
+package cz.miki85.nanocoin.compat.computercraft.fabric;
 
 import com.simibubi.create.compat.computercraft.AbstractComputerBehaviour;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
 
 public class ComputerCraftProxyImpl {
     public static AbstractComputerBehaviour behaviour(SmartBlockEntity sbe) {

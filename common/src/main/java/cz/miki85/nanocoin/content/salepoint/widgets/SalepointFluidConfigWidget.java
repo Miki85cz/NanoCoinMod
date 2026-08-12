@@ -16,19 +16,19 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.widgets;
+package cz.miki85.nanocoin.content.salepoint.widgets;
 
 import com.simibubi.create.AllKeys;
 import com.simibubi.create.AllSoundEvents;
 import com.simibubi.create.foundation.utility.Components;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnanocoin.base.client.rendering.IItemApplicableWidget;
-import dev.ithundxr.createnanocoin.content.salepoint.states.FluidSalepointState;
-import dev.ithundxr.createnanocoin.multiloader.fluid.FluidUnits;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.SalepointFluidFilterPacket;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.base.client.rendering.IItemApplicableWidget;
+import cz.miki85.nanocoin.content.salepoint.states.FluidSalepointState;
+import cz.miki85.nanocoin.multiloader.fluid.FluidUnits;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.SalepointFluidFilterPacket;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.Minecraft;

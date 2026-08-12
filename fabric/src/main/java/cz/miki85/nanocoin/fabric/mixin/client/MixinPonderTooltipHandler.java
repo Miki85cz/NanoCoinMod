@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.fabric.mixin.client;
+package cz.miki85.nanocoin.fabric.mixin.client;
 
 import com.simibubi.create.foundation.ponder.PonderTooltipHandler;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlock;
+import cz.miki85.nanocoin.content.vendor.VendorBlock;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.phys.BlockHitResult;
 import org.spongepowered.asm.mixin.Mixin;

@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry.forge;
+package cz.miki85.nanocoin.registry.forge;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs;
 
-import static dev.ithundxr.createnumismatics.registry.forge.NanoCoinCreativeModeTabsRegistrateDisplayItemsGeneratorImpl.getTabObject;
+import static cz.miki85.nanocoin.registry.forge.NanoCoinCreativeModeTabsRegistrateDisplayItemsGeneratorImpl.getTabObject;
 
 public class NanoCoinCreativeModeTabsTabsImpl {
     public static void use(NanoCoinCreativeModeTabs.Tabs tab) {

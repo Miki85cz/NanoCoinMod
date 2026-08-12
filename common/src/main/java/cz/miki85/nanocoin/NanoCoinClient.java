@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics;
+package cz.miki85.nanocoin;
 
-import dev.ithundxr.createnumismatics.registry.NanoCoinPackets;
-import dev.ithundxr.createnumismatics.registry.NanoCoinPartialModels;
-import dev.ithundxr.createnumismatics.registry.NanoCoinPonderIndex;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.NanoCoinPartialModels;
+import cz.miki85.nanocoin.registry.NanoCoinPonderIndex;
 
 import java.util.HashMap;
 import java.util.Map;

@@ -17,11 +17,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.util;
+package cz.miki85.nanocoin.util;
 
 import com.google.gson.JsonParser;
-import dev.ithundxr.createnanocoin.NanoCoinClient;
-import dev.ithundxr.createnanocoin.multiloader.Env;
+import cz.miki85.nanocoin.NanoCoinClient;
+import cz.miki85.nanocoin.multiloader.Env;
 import net.minecraft.client.Minecraft;
 import org.apache.commons.lang3.mutable.MutableObject;
 

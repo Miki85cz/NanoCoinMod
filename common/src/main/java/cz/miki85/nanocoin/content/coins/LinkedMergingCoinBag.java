@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.coins;
+package cz.miki85.nanocoin.content.coins;
 
 import java.util.function.Consumer;
 import java.util.function.Supplier;

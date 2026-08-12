@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.depositor;
+package cz.miki85.nanocoin.content.depositor;
 
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.ValueBoxTransform;
 import com.simibubi.create.foundation.blockEntity.behaviour.scrollValue.INamedIconOptions;
 import com.simibubi.create.foundation.blockEntity.behaviour.scrollValue.ScrollOptionBehaviour;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Player;
 

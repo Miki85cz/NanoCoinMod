@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader.fabric;
+package cz.miki85.nanocoin.multiloader.fabric;
 
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
 import io.github.fabricators_of_create.porting_lib.util.ServerLifecycleHooks;
 import net.fabricmc.fabric.api.networking.v1.PlayerLookup;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;

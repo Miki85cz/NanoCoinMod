@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend.trust_list;
+package cz.miki85.nanocoin.content.backend.trust_list;
 
-import dev.ithundxr.createnanocoin.content.bank.IDCardItem;
-import dev.ithundxr.createnanocoin.mixin.AccessorSimpleContainer;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.mixin.AccessorSimpleContainer;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.ContainerHelper;
 import net.minecraft.world.SimpleContainer;

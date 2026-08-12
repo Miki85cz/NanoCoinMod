@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend.trust_list;
+package cz.miki85.nanocoin.content.backend.trust_list;
 
 import com.google.common.collect.ImmutableList;
 import net.minecraft.server.level.ServerPlayer;

@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
 
 public interface IAuthorizationChecker {
     boolean isAuthorized(Authorization authorization);

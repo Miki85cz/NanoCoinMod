@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.fabric;
+package cz.miki85.nanocoin.fabric;
 
-import dev.ithundxr.createnumismatics.NanoCoinClient;
-import dev.ithundxr.createnumismatics.events.fabric.ClientEventsFabric;
+import cz.miki85.nanocoin.NanoCoinClient;
+import cz.miki85.nanocoin.events.fabric.ClientEventsFabric;
 import net.fabricmc.api.ClientModInitializer;
 
 public class NanoCoinClientImpl implements ClientModInitializer {

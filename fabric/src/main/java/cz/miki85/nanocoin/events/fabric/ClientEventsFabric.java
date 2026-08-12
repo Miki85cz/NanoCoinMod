@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events.fabric;
+package cz.miki85.nanocoin.events.fabric;
 
-import dev.ithundxr.createnanocoin.events.ClientEvents;
+import cz.miki85.nanocoin.events.ClientEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 
 public class ClientEventsFabric {

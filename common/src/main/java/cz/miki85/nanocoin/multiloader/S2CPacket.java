@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader;
+package cz.miki85.nanocoin.multiloader;
 
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;

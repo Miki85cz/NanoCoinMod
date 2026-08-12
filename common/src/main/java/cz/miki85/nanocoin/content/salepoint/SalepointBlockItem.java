@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint;
+package cz.miki85.nanocoin.content.salepoint;
 
 import com.simibubi.create.AllSoundEvents;
 import com.simibubi.create.CreateClient;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.ChatFormatting;

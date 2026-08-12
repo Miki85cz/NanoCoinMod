@@ -16,18 +16,18 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerBlockEntity;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerRenderer;
-import dev.ithundxr.createnumismatics.content.depositor.AndesiteDepositorBlockEntity;
-import dev.ithundxr.createnumismatics.content.depositor.BrassDepositorBlockEntity;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointBlockEntity;
-import dev.ithundxr.createnumismatics.content.vendor.VendorBlockEntity;
-import dev.ithundxr.createnumismatics.content.vendor.VendorRenderer;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerBlockEntity;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerRenderer;
+import cz.miki85.nanocoin.content.depositor.AndesiteDepositorBlockEntity;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorBlockEntity;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorRenderer;
 
 public class NanoCoinBlockEntities {
     private static final CreateRegistrate REGISTRATE = NanoCoin.registrate();

@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.states;
+package cz.miki85.nanocoin.content.salepoint.states;
 
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.MethodsReturnNonnullByDefault;

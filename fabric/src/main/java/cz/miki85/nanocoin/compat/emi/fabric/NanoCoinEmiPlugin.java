@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.compat.emi.fabric;
+package cz.miki85.nanocoin.compat.emi.fabric;
 
 import dev.emi.emi.api.EmiPlugin;
 import dev.emi.emi.api.EmiRegistry;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointConfigScreen;
-import dev.ithundxr.createnumismatics.content.vendor.VendorScreen;
+import cz.miki85.nanocoin.content.salepoint.SalepointConfigScreen;
+import cz.miki85.nanocoin.content.vendor.VendorScreen;
 
 public class NanoCoinEmiPlugin implements EmiPlugin {
     @Override

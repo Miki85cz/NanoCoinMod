@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader.fluid.forge;
+package cz.miki85.nanocoin.multiloader.fluid.forge;
 
 public class FluidUnitsImpl {
     public static long bucket() {

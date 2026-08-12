@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[${forge_version},)"
-issueTrackerURL = "https://github.com/Layers-of-Railways/CreateNanoCoin/issues"
+issueTrackerURL = "https://github.com/Layers-of-Railways/nanocoin/issues"
 license = "LGPL"
 
 [[mods]]

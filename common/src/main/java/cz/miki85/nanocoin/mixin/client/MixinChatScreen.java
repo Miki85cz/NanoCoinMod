@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.mixin.client;
+package cz.miki85.nanocoin.mixin.client;
 
-import dev.ithundxr.createnanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.Coin;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ChatScreen;
 import org.spongepowered.asm.mixin.Mixin;

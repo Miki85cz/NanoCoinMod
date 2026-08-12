@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
 import net.minecraft.network.FriendlyByteBuf;
 
 public class VendorConfigurationPacket extends BlockEntityConfigurationPacket<VendorBlockEntity> {

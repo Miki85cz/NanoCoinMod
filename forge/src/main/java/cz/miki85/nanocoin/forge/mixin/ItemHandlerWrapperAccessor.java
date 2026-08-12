@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin;
+package cz.miki85.nanocoin.forge.mixin;
 
 import com.simibubi.create.foundation.item.ItemHandlerWrapper;
 import net.minecraftforge.items.IItemHandlerModifiable;

@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.fabric.mixin;
+package cz.miki85.nanocoin.fabric.mixin;
 
-import dev.ithundxr.createnanocoin.annotation.mixin.DevMixin;
+import cz.miki85.nanocoin.annotation.mixin.DevMixin;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.contents.TranslatableContents;

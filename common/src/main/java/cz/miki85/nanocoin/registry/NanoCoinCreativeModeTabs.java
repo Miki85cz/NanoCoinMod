@@ -16,18 +16,18 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.content.processing.sequenced.SequencedAssemblyItem;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import com.tterrag.registrate.util.entry.ItemProviderEntry;
 import com.tterrag.registrate.util.entry.RegistryEntry;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnumismatics.content.bank.CardItem;
-import dev.ithundxr.createnumismatics.content.bank.IDCardItem;
-import dev.ithundxr.createnumismatics.multiloader.Env;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.multiloader.Env;
 import it.unimi.dsi.fastutil.objects.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.Registries;

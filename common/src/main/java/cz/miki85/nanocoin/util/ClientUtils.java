@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.util;
+package cz.miki85.nanocoin.util;
 
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlockEntity;
-import dev.ithundxr.createnanocoin.content.vendor.VendorBlockEntity;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockEntity;
+import cz.miki85.nanocoin.content.vendor.VendorBlockEntity;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.Minecraft;

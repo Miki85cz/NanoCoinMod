@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank;
+package cz.miki85.nanocoin.content.bank;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.simibubi.create.AllSoundEvents;
@@ -27,10 +27,10 @@ import com.simibubi.create.foundation.gui.widget.AbstractSimiWidget;
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
 import com.simibubi.create.foundation.utility.Lang;
-import dev.ithundxr.createnanocoin.base.client.rendering.UIRenderHelper;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.registry.NanoCoinGuiTextures;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.base.client.rendering.UIRenderHelper;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.registry.NanoCoinGuiTextures;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;

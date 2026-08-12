@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.config;
+package cz.miki85.nanocoin.config;
 
 import com.simibubi.create.foundation.config.ConfigBase;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.Coin;
 
 @SuppressWarnings("unused")
 public class CCommon extends ConfigBase {

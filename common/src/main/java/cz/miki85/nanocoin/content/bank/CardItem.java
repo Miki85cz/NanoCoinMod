@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.bank;
+package cz.miki85.nanocoin.content.bank;
 
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.util.UsernameUtils;
+import cz.miki85.nanocoin.util.UsernameUtils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;

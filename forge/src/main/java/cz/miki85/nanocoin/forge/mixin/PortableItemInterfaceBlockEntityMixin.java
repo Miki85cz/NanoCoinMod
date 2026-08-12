@@ -16,17 +16,17 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin;
+package cz.miki85.nanocoin.forge.mixin;
 
 import com.llamalad7.mixinextras.sugar.Local;
 import com.simibubi.create.content.contraptions.Contraption;
 import com.simibubi.create.content.contraptions.actors.psi.PortableItemInterfaceBlockEntity;
 import com.simibubi.create.content.contraptions.actors.psi.PortableStorageInterfaceBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.ItemSalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.forge.InvalidatableWrappingItemBufferHandler;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.salepoint.behaviours.ItemSalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.containers.forge.InvalidatableWrappingItemBufferHandler;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.item.ItemStack;

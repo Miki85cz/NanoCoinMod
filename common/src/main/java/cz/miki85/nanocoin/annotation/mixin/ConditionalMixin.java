@@ -22,9 +22,9 @@
  * SOFTWARE.
  */
 
-package dev.ithundxr.createnanocoin.annotation.mixin;
+package cz.miki85.nanocoin.annotation.mixin;
 
-import dev.ithundxr.createnanocoin.compat.Mods;
+import cz.miki85.nanocoin.compat.Mods;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

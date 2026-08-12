@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
-import dev.ithundxr.createnanocoin.content.backend.sub_authorization.Authorization;
+import cz.miki85.nanocoin.content.backend.sub_authorization.Authorization;
 
 /**
  * This is a marker interface, which should be used on {@link IDeductable} implementations that re-check the authorization before every deduction.

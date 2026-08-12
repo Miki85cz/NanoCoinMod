@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend.sub_authorization;
+package cz.miki85.nanocoin.content.backend.sub_authorization;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.registry.NanoCoinGuiTextures;
+import cz.miki85.nanocoin.registry.NanoCoinGuiTextures;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.StringRepresentable;
 import org.jetbrains.annotations.NotNull;

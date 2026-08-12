@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry.forge;
+package cz.miki85.nanocoin.registry.forge;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.registry.NanoCoinBlocks;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.RegistrateDisplayItemsGenerator;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.Tabs;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.RegistrateDisplayItemsGenerator;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.Tabs;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;

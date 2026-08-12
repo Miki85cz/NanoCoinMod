@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint;
+package cz.miki85.nanocoin.content.salepoint;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.AllSoundEvents;
@@ -27,28 +27,28 @@ import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
 import com.simibubi.create.foundation.utility.Lang;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.compat.computercraft.ComputerCraftProxy;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.content.backend.*;
-import dev.ithundxr.createnanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListContainer;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListHolder;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListMenu;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnanocoin.content.bank.CardItem;
-import dev.ithundxr.createnanocoin.content.coins.DiscreteCoinBag;
-import dev.ithundxr.createnanocoin.content.salepoint.Transaction.TransactionResult;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
-import dev.ithundxr.createnanocoin.content.salepoint.states.SalepointTypes;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
-import dev.ithundxr.createnanocoin.registry.NanoCoinMenuTypes;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
-import dev.ithundxr.createnanocoin.registry.packets.OpenTrustListPacket;
-import dev.ithundxr.createnanocoin.util.TextUtils;
-import dev.ithundxr.createnanocoin.util.UsernameUtils;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.compat.computercraft.ComputerCraftProxy;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.content.backend.*;
+import cz.miki85.nanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListContainer;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListHolder;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListMenu;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.coins.DiscreteCoinBag;
+import cz.miki85.nanocoin.content.salepoint.Transaction.TransactionResult;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.content.salepoint.states.SalepointTypes;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinMenuTypes;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.registry.packets.OpenTrustListPacket;
+import cz.miki85.nanocoin.util.TextUtils;
+import cz.miki85.nanocoin.util.UsernameUtils;
+import cz.miki85.nanocoin.util.Utils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.ChatFormatting;

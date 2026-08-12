@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events.fabric;
+package cz.miki85.nanocoin.events.fabric;
 
-import dev.ithundxr.createnanocoin.events.CommonEvents;
+import cz.miki85.nanocoin.events.CommonEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerWorldEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;

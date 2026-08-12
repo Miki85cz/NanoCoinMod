@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.forge;
+package cz.miki85.nanocoin.forge;
 
 import com.mojang.brigadier.CommandDispatcher;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.config.forge.NanoCoinConfigImpl;
-import dev.ithundxr.createnumismatics.multiloader.Env;
-import dev.ithundxr.createnumismatics.registry.commands.arguments.EnumArgument;
-import dev.ithundxr.createnumismatics.registry.forge.NanoCoinCreativeModeTabsImpl;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.config.forge.NanoCoinConfigImpl;
+import cz.miki85.nanocoin.multiloader.Env;
+import cz.miki85.nanocoin.registry.commands.arguments.EnumArgument;
+import cz.miki85.nanocoin.registry.forge.NanoCoinCreativeModeTabsImpl;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands.CommandSelection;
 import net.minecraft.commands.synchronization.ArgumentTypeInfos;

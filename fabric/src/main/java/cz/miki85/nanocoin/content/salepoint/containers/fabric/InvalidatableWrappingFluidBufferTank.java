@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.containers.fabric;
+package cz.miki85.nanocoin.content.salepoint.containers.fabric;
 
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.fabric.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableAbstractBuffer;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.fabric.MultiloaderFluidStackImpl;
 import io.github.fabricators_of_create.porting_lib.transfer.fluid.FluidTank;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
 import net.fabricmc.fabric.api.transfer.v1.storage.Storage;

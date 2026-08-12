@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events;
+package cz.miki85.nanocoin.events;
 
-import dev.ithundxr.createnanocoin.content.salepoint.SalepointBlockItem;
+import cz.miki85.nanocoin.content.salepoint.SalepointBlockItem;
 
 public class ClientEvents {
     public static void onTick() {

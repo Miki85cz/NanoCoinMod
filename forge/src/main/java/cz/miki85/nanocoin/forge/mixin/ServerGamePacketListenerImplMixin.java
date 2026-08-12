@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin;
+package cz.miki85.nanocoin.forge.mixin;
 
-import dev.ithundxr.createnanocoin.multiloader.PacketSet;
-import dev.ithundxr.createnanocoin.multiloader.forge.PacketSetImpl;
+import cz.miki85.nanocoin.multiloader.PacketSet;
+import cz.miki85.nanocoin.multiloader.forge.PacketSetImpl;
 import net.minecraft.network.protocol.game.ServerboundCustomPayloadPacket;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;

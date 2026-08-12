@@ -16,15 +16,15 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.compat.jei.forge;
+package cz.miki85.nanocoin.compat.jei.forge;
 
 import com.simibubi.create.AllKeys;
 import com.simibubi.create.foundation.gui.menu.AbstractSimiContainerScreen;
 import com.simibubi.create.foundation.gui.menu.MenuBase;
-import dev.ithundxr.createnanocoin.content.backend.IGhostItemMenu;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.GhostItemSubmitPacket;
-import dev.ithundxr.createnanocoin.util.ClientCraftingUtils;
+import cz.miki85.nanocoin.content.backend.IGhostItemMenu;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.GhostItemSubmitPacket;
+import cz.miki85.nanocoin.util.ClientCraftingUtils;
 import mezz.jei.api.constants.VanillaTypes;
 import mezz.jei.api.gui.handlers.IGhostIngredientHandler;
 import mezz.jei.api.ingredients.ITypedIngredient;

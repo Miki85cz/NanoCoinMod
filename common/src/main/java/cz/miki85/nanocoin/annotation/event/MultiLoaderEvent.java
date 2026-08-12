@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.annotation.event;
+package cz.miki85.nanocoin.annotation.event;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

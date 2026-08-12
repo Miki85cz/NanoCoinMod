@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.mixin;
+package cz.miki85.nanocoin.mixin;
 
 import com.llamalad7.mixinextras.sugar.Local;
-import dev.ithundxr.createnanocoin.content.coins.SlotDiscreteCoinBag;
+import cz.miki85.nanocoin.content.coins.SlotDiscreteCoinBag;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;

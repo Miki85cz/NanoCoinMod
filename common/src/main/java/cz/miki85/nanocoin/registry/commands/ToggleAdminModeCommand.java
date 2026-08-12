@@ -16,11 +16,11 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.commands;
+package cz.miki85.nanocoin.registry.commands;
 
 import com.mojang.brigadier.builder.ArgumentBuilder;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.mixin_interfaces.IAdminModePlayer;
+import cz.miki85.nanocoin.mixin_interfaces.IAdminModePlayer;
 import net.minecraft.commands.CommandSourceStack;
 
 import static net.minecraft.commands.Commands.literal;

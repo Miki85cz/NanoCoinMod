@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics;
+package cz.miki85.nanocoin;
 
 import com.mojang.brigadier.CommandDispatcher;
 import com.simibubi.create.Create;
@@ -28,19 +28,19 @@ import com.simibubi.create.foundation.item.TooltipModifier;
 import com.simibubi.create.foundation.ponder.PonderLocalization;
 import com.tterrag.registrate.providers.ProviderType;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnumismatics.base.data.NanoCoinTagGen;
-import dev.ithundxr.createnumismatics.base.data.emi.EmiExcludedTagGen;
-import dev.ithundxr.createnumismatics.base.data.lang.NanoCoinLangGen;
-import dev.ithundxr.createnumismatics.base.data.recipe.NanoCoinSequencedAssemblyRecipeGen;
-import dev.ithundxr.createnumismatics.base.data.recipe.NanoCoinStandardRecipeGen;
-import dev.ithundxr.createnumismatics.content.backend.GlobalBankManager;
-import dev.ithundxr.createnumismatics.multiloader.Loader;
-import dev.ithundxr.createnumismatics.registry.NanoCoinAdvancements;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCommands;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.Tabs;
-import dev.ithundxr.createnumismatics.registry.NanoCoinPackets;
-import dev.ithundxr.createnumismatics.util.MethodVarHandleUtils;
-import dev.ithundxr.createnumismatics.util.Utils;
+import cz.miki85.nanocoin.base.data.NanoCoinTagGen;
+import cz.miki85.nanocoin.base.data.emi.EmiExcludedTagGen;
+import cz.miki85.nanocoin.base.data.lang.NanoCoinLangGen;
+import cz.miki85.nanocoin.base.data.recipe.NanoCoinSequencedAssemblyRecipeGen;
+import cz.miki85.nanocoin.base.data.recipe.NanoCoinStandardRecipeGen;
+import cz.miki85.nanocoin.content.backend.GlobalBankManager;
+import cz.miki85.nanocoin.multiloader.Loader;
+import cz.miki85.nanocoin.registry.NanoCoinAdvancements;
+import cz.miki85.nanocoin.registry.NanoCoinCommands;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.Tabs;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.util.MethodVarHandleUtils;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.SharedConstants;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.data.DataGenerator;

@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.google.common.collect.Sets;
-import dev.ithundxr.createnumismatics.content.backend.Coin;
-import dev.ithundxr.createnumismatics.registry.advancement.NanoCoinAdvancement;
-import dev.ithundxr.createnumismatics.registry.advancement.NanoCoinAdvancement.Builder;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.registry.advancement.NanoCoinAdvancement;
+import cz.miki85.nanocoin.registry.advancement.NanoCoinAdvancement.Builder;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
@@ -39,8 +39,8 @@ import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import java.util.function.UnaryOperator;
 
-import static dev.ithundxr.createnumismatics.registry.advancement.NanoCoinAdvancement.TaskType.SECRET;
-import static dev.ithundxr.createnumismatics.registry.advancement.NanoCoinAdvancement.TaskType.SILENT;
+import static cz.miki85.nanocoin.registry.advancement.NanoCoinAdvancement.TaskType.SECRET;
+import static cz.miki85.nanocoin.registry.advancement.NanoCoinAdvancement.TaskType.SILENT;
 
 public class NanoCoinAdvancements implements DataProvider {
 

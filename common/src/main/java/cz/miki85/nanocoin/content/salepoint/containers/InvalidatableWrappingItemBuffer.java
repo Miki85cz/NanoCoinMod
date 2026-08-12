@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.containers;
+package cz.miki85.nanocoin.content.salepoint.containers;
 
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.item.ItemStack;

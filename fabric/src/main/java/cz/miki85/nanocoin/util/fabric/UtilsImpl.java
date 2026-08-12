@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.util.fabric;
+package cz.miki85.nanocoin.util.fabric;
 
 import io.github.fabricators_of_create.porting_lib.util.NetworkHooks;
 import net.fabricmc.loader.api.FabricLoader;

@@ -16,17 +16,17 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.base.data;
+package cz.miki85.nanocoin.base.data;
 
 import com.simibubi.create.foundation.data.TagGen;
 import com.tterrag.registrate.providers.RegistrateItemTagsProvider;
 import com.tterrag.registrate.providers.RegistrateTagsProvider;
 import dev.architectury.injectables.annotations.ExpectPlatform;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.multiloader.CommonTags;
-import dev.ithundxr.createnumismatics.registry.NanoCoinTags;
-import dev.ithundxr.createnumismatics.registry.NanoCoinTags.AllBlockTags;
-import dev.ithundxr.createnumismatics.registry.NanoCoinTags.AllItemTags;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.multiloader.CommonTags;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.registry.NanoCoinTags.AllBlockTags;
+import cz.miki85.nanocoin.registry.NanoCoinTags.AllItemTags;
 import net.minecraft.core.DefaultedRegistry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.tags.TagsProvider;

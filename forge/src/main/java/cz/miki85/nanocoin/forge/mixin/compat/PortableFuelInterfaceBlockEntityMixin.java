@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.forge.mixin.compat;
+package cz.miki85.nanocoin.forge.mixin.compat;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
@@ -28,15 +28,15 @@ import com.simibubi.create.content.contraptions.Contraption;
 import com.simibubi.create.content.contraptions.actors.psi.PortableStorageInterfaceBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
 import com.simibubi.create.foundation.fluid.CombinedTankWrapper;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.annotation.mixin.ConditionalMixin;
-import dev.ithundxr.createnanocoin.compat.Mods;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.FluidSalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.forge.InvalidatableWrappingFluidBufferTank;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
-import dev.ithundxr.createnanocoin.multiloader.fluid.MultiloaderFluidStack;
-import dev.ithundxr.createnanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.annotation.mixin.ConditionalMixin;
+import cz.miki85.nanocoin.compat.Mods;
+import cz.miki85.nanocoin.content.salepoint.behaviours.FluidSalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.behaviours.SalepointTargetBehaviour;
+import cz.miki85.nanocoin.content.salepoint.containers.forge.InvalidatableWrappingFluidBufferTank;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.multiloader.fluid.MultiloaderFluidStack;
+import cz.miki85.nanocoin.multiloader.fluid.forge.MultiloaderFluidStackImpl;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.level.block.entity.BlockEntityType;

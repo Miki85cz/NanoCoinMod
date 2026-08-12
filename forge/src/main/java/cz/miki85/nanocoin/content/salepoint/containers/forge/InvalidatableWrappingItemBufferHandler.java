@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.containers.forge;
+package cz.miki85.nanocoin.content.salepoint.containers.forge;
 
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.items.IItemHandlerModifiable;

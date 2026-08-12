@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint;
+package cz.miki85.nanocoin.content.salepoint;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.foundation.gui.AllGuiTextures;
@@ -29,16 +29,16 @@ import com.simibubi.create.foundation.gui.widget.ScrollInput;
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
 import com.simibubi.create.foundation.utility.Iterate;
-import dev.ithundxr.createnanocoin.base.client.rendering.UIRenderHelper;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.salepoint.states.ISalepointState;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlocks;
-import dev.ithundxr.createnanocoin.registry.NanoCoinGuiTextures;
-import dev.ithundxr.createnanocoin.registry.NanoCoinIcons;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.packets.SalepointPurchasePacket;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.base.client.rendering.UIRenderHelper;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.salepoint.states.ISalepointState;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinGuiTextures;
+import cz.miki85.nanocoin.registry.NanoCoinIcons;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.packets.SalepointPurchasePacket;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Renderable;

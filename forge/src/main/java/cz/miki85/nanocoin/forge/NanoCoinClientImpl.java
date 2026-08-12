@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.forge;
+package cz.miki85.nanocoin.forge;
 
-import dev.ithundxr.createnumismatics.NanoCoinClient;
+import cz.miki85.nanocoin.NanoCoinClient;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.common.Mod;
 

@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.events.forge;
+package cz.miki85.nanocoin.events.forge;
 
-import dev.ithundxr.createnanocoin.events.ClientEvents;
+import cz.miki85.nanocoin.events.ClientEvents;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;

@@ -16,17 +16,17 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.foundation.blockEntity.behaviour.scrollValue.INamedIconOptions;
 import com.simibubi.create.foundation.gui.AllIcons;
 import com.simibubi.create.foundation.utility.Components;
 import com.simibubi.create.foundation.utility.Couple;
-import dev.ithundxr.createnanocoin.config.NanoCoinConfig;
-import dev.ithundxr.createnanocoin.registry.NanoCoinIcons;
-import dev.ithundxr.createnanocoin.registry.NanoCoinItems;
-import dev.ithundxr.createnanocoin.util.TextUtils;
+import cz.miki85.nanocoin.config.NanoCoinConfig;
+import cz.miki85.nanocoin.registry.NanoCoinIcons;
+import cz.miki85.nanocoin.registry.NanoCoinItems;
+import cz.miki85.nanocoin.util.TextUtils;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
@@ -34,7 +34,7 @@ import net.minecraft.world.item.Rarity;
 import java.util.*;
 import java.util.function.BiConsumer;
 
-import static dev.ithundxr.createnanocoin.registry.NanoCoinIcons.*;
+import static cz.miki85.nanocoin.registry.NanoCoinIcons.*;
 
 /*
 64 spurs to a cog

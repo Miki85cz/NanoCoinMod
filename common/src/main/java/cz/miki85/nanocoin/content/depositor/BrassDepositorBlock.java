@@ -16,14 +16,14 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.depositor;
+package cz.miki85.nanocoin.content.depositor;
 
 import com.simibubi.create.AllSoundEvents;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
-import dev.ithundxr.createnanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
-import dev.ithundxr.createnanocoin.registry.NanoCoinBlockEntities;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.backend.behaviours.SliderStylePriceBehaviour;
+import cz.miki85.nanocoin.registry.NanoCoinBlockEntities;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;

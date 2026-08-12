@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.multiloader.fabric;
+package cz.miki85.nanocoin.multiloader.fabric;
 
-import dev.ithundxr.createnanocoin.multiloader.C2SPacket;
-import dev.ithundxr.createnanocoin.multiloader.PacketSet;
-import dev.ithundxr.createnanocoin.multiloader.PlayerSelection;
-import dev.ithundxr.createnanocoin.multiloader.S2CPacket;
+import cz.miki85.nanocoin.multiloader.C2SPacket;
+import cz.miki85.nanocoin.multiloader.PacketSet;
+import cz.miki85.nanocoin.multiloader.PlayerSelection;
+import cz.miki85.nanocoin.multiloader.S2CPacket;
 import com.simibubi.create.AllPackets;
 import com.simibubi.create.foundation.networking.SimplePacketBase;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;

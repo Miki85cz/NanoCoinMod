@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin;
+package cz.miki85.nanocoin;
 
-import dev.ithundxr.createnanocoin.registry.NanoCoinAdvancements;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTriggers;
+import cz.miki85.nanocoin.registry.NanoCoinAdvancements;
+import cz.miki85.nanocoin.registry.NanoCoinTriggers;
 
 public class ModSetupLate {
     public static void registerPostRegistration() {

@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint.states.forge;
+package cz.miki85.nanocoin.content.salepoint.states.forge;
 
-import dev.ithundxr.createnanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
-import dev.ithundxr.createnanocoin.content.salepoint.containers.forge.InvalidatableWrappingItemBufferHandler;
+import cz.miki85.nanocoin.content.salepoint.containers.InvalidatableWrappingItemBuffer;
+import cz.miki85.nanocoin.content.salepoint.containers.forge.InvalidatableWrappingItemBufferHandler;
 import net.minecraft.world.SimpleContainer;
 
 public class ItemSalepointStateImpl {

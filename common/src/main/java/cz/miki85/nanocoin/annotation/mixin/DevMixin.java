@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.annotation.mixin;
+package cz.miki85.nanocoin.annotation.mixin;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

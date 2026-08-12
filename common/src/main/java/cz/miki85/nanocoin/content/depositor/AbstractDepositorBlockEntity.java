@@ -16,25 +16,25 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.depositor;
+package cz.miki85.nanocoin.content.depositor;
 
 import com.google.common.collect.ImmutableList;
 import com.simibubi.create.content.equipment.goggles.IHaveHoveringInformation;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
-import dev.ithundxr.createnanocoin.NanoCoin;
-import dev.ithundxr.createnanocoin.content.backend.BankAccount;
-import dev.ithundxr.createnanocoin.content.backend.Coin;
-import dev.ithundxr.createnanocoin.content.backend.Trusted;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListContainer;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListHolder;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem;
-import dev.ithundxr.createnanocoin.content.bank.AuthorizedCardItem.AuthorizationPair;
-import dev.ithundxr.createnanocoin.content.bank.CardItem;
-import dev.ithundxr.createnanocoin.content.coins.DiscreteCoinBag;
-import dev.ithundxr.createnanocoin.registry.NanoCoinPackets;
-import dev.ithundxr.createnanocoin.registry.NanoCoinTags;
-import dev.ithundxr.createnanocoin.registry.packets.OpenTrustListPacket;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.BankAccount;
+import cz.miki85.nanocoin.content.backend.Coin;
+import cz.miki85.nanocoin.content.backend.Trusted;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListContainer;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListHolder;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem;
+import cz.miki85.nanocoin.content.bank.AuthorizedCardItem.AuthorizationPair;
+import cz.miki85.nanocoin.content.bank.CardItem;
+import cz.miki85.nanocoin.content.coins.DiscreteCoinBag;
+import cz.miki85.nanocoin.registry.NanoCoinPackets;
+import cz.miki85.nanocoin.registry.NanoCoinTags;
+import cz.miki85.nanocoin.registry.packets.OpenTrustListPacket;
+import cz.miki85.nanocoin.util.Utils;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.core.BlockPos;

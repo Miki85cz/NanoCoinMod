@@ -16,31 +16,31 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry;
+package cz.miki85.nanocoin.registry;
 
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.builders.MenuBuilder;
 import com.tterrag.registrate.util.entry.MenuEntry;
 import com.tterrag.registrate.util.nullness.NonNullSupplier;
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.content.backend.trust_list.TrustListMenu;
-import dev.ithundxr.createnumismatics.content.backend.trust_list.TrustListScreen;
-import dev.ithundxr.createnumismatics.content.bank.SubAccountListMenu;
-import dev.ithundxr.createnumismatics.content.bank.SubAccountListScreen;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerMenu;
-import dev.ithundxr.createnumismatics.content.bank.blaze_banker.BlazeBankerScreen;
-import dev.ithundxr.createnumismatics.content.depositor.AndesiteDepositorMenu;
-import dev.ithundxr.createnumismatics.content.depositor.AndesiteDepositorScreen;
-import dev.ithundxr.createnumismatics.content.bank.BankMenu;
-import dev.ithundxr.createnumismatics.content.bank.BankScreen;
-import dev.ithundxr.createnumismatics.content.depositor.BrassDepositorMenu;
-import dev.ithundxr.createnumismatics.content.depositor.BrassDepositorScreen;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointConfigMenu;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointConfigScreen;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointPurchaseMenu;
-import dev.ithundxr.createnumismatics.content.salepoint.SalepointPurchaseScreen;
-import dev.ithundxr.createnumismatics.content.vendor.VendorMenu;
-import dev.ithundxr.createnumismatics.content.vendor.VendorScreen;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListMenu;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListScreen;
+import cz.miki85.nanocoin.content.bank.SubAccountListMenu;
+import cz.miki85.nanocoin.content.bank.SubAccountListScreen;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerMenu;
+import cz.miki85.nanocoin.content.bank.blaze_banker.BlazeBankerScreen;
+import cz.miki85.nanocoin.content.depositor.AndesiteDepositorMenu;
+import cz.miki85.nanocoin.content.depositor.AndesiteDepositorScreen;
+import cz.miki85.nanocoin.content.bank.BankMenu;
+import cz.miki85.nanocoin.content.bank.BankScreen;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorMenu;
+import cz.miki85.nanocoin.content.depositor.BrassDepositorScreen;
+import cz.miki85.nanocoin.content.salepoint.SalepointConfigMenu;
+import cz.miki85.nanocoin.content.salepoint.SalepointConfigScreen;
+import cz.miki85.nanocoin.content.salepoint.SalepointPurchaseMenu;
+import cz.miki85.nanocoin.content.salepoint.SalepointPurchaseScreen;
+import cz.miki85.nanocoin.content.vendor.VendorMenu;
+import cz.miki85.nanocoin.content.vendor.VendorScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.MenuAccess;
 import net.minecraft.world.inventory.AbstractContainerMenu;

@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.mixin;
+package cz.miki85.nanocoin.mixin;
 
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.ContainerListener;

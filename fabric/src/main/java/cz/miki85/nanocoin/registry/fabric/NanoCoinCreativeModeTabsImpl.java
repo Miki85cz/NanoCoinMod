@@ -16,13 +16,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnumismatics.registry.fabric;
+package cz.miki85.nanocoin.registry.fabric;
 
-import dev.ithundxr.createnumismatics.NanoCoin;
-import dev.ithundxr.createnumismatics.registry.NanoCoinBlocks;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.RegistrateDisplayItemsGenerator;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.TabInfo;
-import dev.ithundxr.createnumismatics.registry.NanoCoinCreativeModeTabs.Tabs;
+import cz.miki85.nanocoin.NanoCoin;
+import cz.miki85.nanocoin.registry.NanoCoinBlocks;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.RegistrateDisplayItemsGenerator;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.TabInfo;
+import cz.miki85.nanocoin.registry.NanoCoinCreativeModeTabs.Tabs;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;

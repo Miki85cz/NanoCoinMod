@@ -16,12 +16,12 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.salepoint;
+package cz.miki85.nanocoin.content.salepoint;
 
 import com.simibubi.create.AllSoundEvents;
-import dev.ithundxr.createnanocoin.content.backend.IAuthorizationCheckingDeductable;
-import dev.ithundxr.createnanocoin.content.backend.IDeductable;
-import dev.ithundxr.createnanocoin.content.backend.ReasonHolder;
+import cz.miki85.nanocoin.content.backend.IAuthorizationCheckingDeductable;
+import cz.miki85.nanocoin.content.backend.IDeductable;
+import cz.miki85.nanocoin.content.backend.ReasonHolder;
 
 public class Transaction<T> {
     private final IAuthorizationCheckingDeductable deductable;

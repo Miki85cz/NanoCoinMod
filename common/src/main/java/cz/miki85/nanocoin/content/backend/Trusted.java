@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend;
+package cz.miki85.nanocoin.content.backend;
 
-import dev.ithundxr.createnanocoin.mixin_interfaces.IAdminModePlayer;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.mixin_interfaces.IAdminModePlayer;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Items;

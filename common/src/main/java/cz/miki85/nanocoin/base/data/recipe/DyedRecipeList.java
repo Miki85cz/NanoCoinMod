@@ -16,9 +16,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.base.data.recipe;
+package cz.miki85.nanocoin.base.data.recipe;
 
-import dev.ithundxr.createnanocoin.base.data.recipe.NanoCoinRecipeProvider.GeneratedRecipe;
+import cz.miki85.nanocoin.base.data.recipe.NanoCoinRecipeProvider.GeneratedRecipe;
 import net.minecraft.world.item.DyeColor;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

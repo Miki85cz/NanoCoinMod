@@ -16,10 +16,10 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.registry.packets;
+package cz.miki85.nanocoin.registry.packets;
 
 import com.simibubi.create.foundation.blockEntity.SyncedBlockEntity;
-import dev.ithundxr.createnanocoin.content.backend.trust_list.TrustListHolder;
+import cz.miki85.nanocoin.content.backend.trust_list.TrustListHolder;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 

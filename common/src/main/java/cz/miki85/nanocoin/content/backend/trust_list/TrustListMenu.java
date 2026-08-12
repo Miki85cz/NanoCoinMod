@@ -16,7 +16,7 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package dev.ithundxr.createnanocoin.content.backend.trust_list;
+package cz.miki85.nanocoin.content.backend.trust_list;
 
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.SyncedBlockEntity;
@@ -26,13 +26,13 @@ import com.simibubi.create.foundation.blockEntity.behaviour.scrollValue.ScrollOp
 import com.simibubi.create.foundation.gui.AllIcons;
 import com.simibubi.create.foundation.gui.menu.MenuBase;
 import com.simibubi.create.foundation.utility.Components;
-import dev.ithundxr.createnanocoin.content.backend.Trusted;
-import dev.ithundxr.createnanocoin.content.bank.IDCardItem;
-import dev.ithundxr.createnanocoin.content.bank.IDCardSlot.BoundIDCardSlot;
-import dev.ithundxr.createnanocoin.content.coins.CoinItem;
-import dev.ithundxr.createnanocoin.content.depositor.ProtectedScrollOptionBehaviour;
-import dev.ithundxr.createnanocoin.registry.NanoCoinMenuTypes;
-import dev.ithundxr.createnanocoin.util.Utils;
+import cz.miki85.nanocoin.content.backend.Trusted;
+import cz.miki85.nanocoin.content.bank.IDCardItem;
+import cz.miki85.nanocoin.content.bank.IDCardSlot.BoundIDCardSlot;
+import cz.miki85.nanocoin.content.coins.CoinItem;
+import cz.miki85.nanocoin.content.depositor.ProtectedScrollOptionBehaviour;
+import cz.miki85.nanocoin.registry.NanoCoinMenuTypes;
+import cz.miki85.nanocoin.util.Utils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.core.Direction;
