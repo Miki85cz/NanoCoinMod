@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///cyan_card"
+        "recipe": "nanocoin:crafting///cyan_card"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///cyan_card"
+      "nanocoin:crafting///cyan_card"
     ]
   },
   "sends_telemetry_event": false

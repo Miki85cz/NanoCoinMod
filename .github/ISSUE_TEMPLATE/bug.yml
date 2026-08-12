@@ -1,5 +1,5 @@
 name: I found a bug!
-description: "Report some other kind of issue. You should ask in the Discord first to make sure it's actually a bug with Numismatics."
+description: "Report some other kind of issue. You should ask in the Discord first to make sure it's actually a bug with NanoCoin."
 labels: [ "type: bug" ]
 body:
   -   type: textarea
@@ -38,4 +38,4 @@ body:
 
   -   type: markdown
       attributes:
-        value: "Thank you for taking the time to make a report and help improve Numismatics!"
+        value: "Thank you for taking the time to make a report and help improve NanoCoin!"

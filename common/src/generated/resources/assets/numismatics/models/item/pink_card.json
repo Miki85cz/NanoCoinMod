@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "numismatics:item/card/pink_card"
+    "layer0": "nanocoin:item/card/pink_card"
   }
 }

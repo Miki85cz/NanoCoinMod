@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///bank_terminal"
+        "recipe": "nanocoin:crafting///bank_terminal"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///bank_terminal"
+      "nanocoin:crafting///bank_terminal"
     ]
   },
   "sends_telemetry_event": false

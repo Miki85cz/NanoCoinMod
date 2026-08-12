@@ -1,21 +1,21 @@
 {
   "replace": false,
   "values": [
-    "numismatics:white_authorized_card",
-    "numismatics:orange_authorized_card",
-    "numismatics:magenta_authorized_card",
-    "numismatics:light_blue_authorized_card",
-    "numismatics:yellow_authorized_card",
-    "numismatics:lime_authorized_card",
-    "numismatics:pink_authorized_card",
-    "numismatics:gray_authorized_card",
-    "numismatics:light_gray_authorized_card",
-    "numismatics:cyan_authorized_card",
-    "numismatics:purple_authorized_card",
-    "numismatics:blue_authorized_card",
-    "numismatics:brown_authorized_card",
-    "numismatics:green_authorized_card",
-    "numismatics:red_authorized_card",
-    "numismatics:black_authorized_card"
+    "nanocoin:white_authorized_card",
+    "nanocoin:orange_authorized_card",
+    "nanocoin:magenta_authorized_card",
+    "nanocoin:light_blue_authorized_card",
+    "nanocoin:yellow_authorized_card",
+    "nanocoin:lime_authorized_card",
+    "nanocoin:pink_authorized_card",
+    "nanocoin:gray_authorized_card",
+    "nanocoin:light_gray_authorized_card",
+    "nanocoin:cyan_authorized_card",
+    "nanocoin:purple_authorized_card",
+    "nanocoin:blue_authorized_card",
+    "nanocoin:brown_authorized_card",
+    "nanocoin:green_authorized_card",
+    "nanocoin:red_authorized_card",
+    "nanocoin:black_authorized_card"
   ]
 }

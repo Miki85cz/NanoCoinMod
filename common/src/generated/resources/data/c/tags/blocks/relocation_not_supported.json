@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "#numismatics:internal/relocation_not_supported"
+    "#nanocoin:internal/relocation_not_supported"
   ]
 }

@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "numismatics:andesite_depositor",
-    "numismatics:bank_terminal",
-    "numismatics:blaze_banker",
-    "numismatics:brass_depositor",
-    "numismatics:creative_vendor",
-    "numismatics:salepoint",
-    "numismatics:vendor"
+    "nanocoin:andesite_depositor",
+    "nanocoin:bank_terminal",
+    "nanocoin:blaze_banker",
+    "nanocoin:brass_depositor",
+    "nanocoin:creative_vendor",
+    "nanocoin:salepoint",
+    "nanocoin:vendor"
   ]
 }

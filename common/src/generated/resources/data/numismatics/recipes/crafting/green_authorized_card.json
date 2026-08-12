@@ -3,20 +3,20 @@
   "category": "misc",
   "key": {
     "/": {
-      "tag": "numismatics:internal/dyes/green_dyes"
+      "tag": "nanocoin:internal/dyes/green_dyes"
     },
     "@": {
       "item": "create:precision_mechanism"
     },
     "_": {
-      "tag": "numismatics:internal/plates/gold_plates"
+      "tag": "nanocoin:internal/plates/gold_plates"
     }
   },
   "pattern": [
     "@_/"
   ],
   "result": {
-    "item": "numismatics:green_authorized_card"
+    "item": "nanocoin:green_authorized_card"
   },
   "show_notification": true
 }

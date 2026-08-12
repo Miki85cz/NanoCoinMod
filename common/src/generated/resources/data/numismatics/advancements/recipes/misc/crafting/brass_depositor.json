@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///brass_depositor"
+        "recipe": "nanocoin:crafting///brass_depositor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///brass_depositor"
+      "nanocoin:crafting///brass_depositor"
     ]
   },
   "sends_telemetry_event": false

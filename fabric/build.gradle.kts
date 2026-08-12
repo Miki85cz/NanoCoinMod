@@ -1,5 +1,5 @@
 /*
- * Numismatics
+ * NanoCoin
  * Copyright (c) 2024 The Railways Team
  *
  * This program is free software: you can redistribute it and/or modify
@@ -31,7 +31,7 @@ loom {
             name = "Minecraft Data"
             vmArg("-Dfabric-api.datagen")
             vmArg("-Dfabric-api.datagen.output-dir=${common.file("src/generated/resources")}")
-            vmArg("-Dfabric-api.datagen.modid=numismatics")
+            vmArg("-Dfabric-api.datagen.modid=nanocoin")
             vmArg("-Dporting_lib.datagen.existing_resources=${common.file("src/main/resources")}")
         }
 
@@ -118,7 +118,7 @@ publishMods {
     version.set(project.version.toString())
     changelog = ChangelogText.getChangelogText(rootProject).toString()
     type = STABLE
-    displayName = "Numismatics ${"mod_version"()} Fabric ${"minecraft_version"()}"
+    displayName = "NanoCoin ${"mod_version"()} Fabric ${"minecraft_version"()}"
     modLoaders.add("fabric")
     modLoaders.add("quilt")
 

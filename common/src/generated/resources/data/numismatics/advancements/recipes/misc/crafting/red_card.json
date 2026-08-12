@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///red_card"
+        "recipe": "nanocoin:crafting///red_card"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///red_card"
+      "nanocoin:crafting///red_card"
     ]
   },
   "sends_telemetry_event": false

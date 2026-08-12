@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "numismatics:cog"
+      "item": "nanocoin:cog"
     },
     {
       "item": "create:sturdy_sheet"
@@ -13,6 +13,6 @@
     }
   ],
   "result": {
-    "item": "numismatics:banking_guide"
+    "item": "nanocoin:banking_guide"
   }
 }

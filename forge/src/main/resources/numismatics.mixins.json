@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "dev.ithundxr.createnumismatics.forge.mixin",
+  "package": "dev.ithundxr.createnanocoin.forge.mixin",
   "compatibilityLevel": "JAVA_17",
   "client": [
     "client.ClientPacketListenerMixin",
@@ -28,5 +28,5 @@
   "injectors": {
     "defaultRequire": 1
   },
-  "plugin": "dev.ithundxr.createnumismatics.forge.mixin.plugin.NumismaticsMixinPlugin"
+  "plugin": "dev.ithundxr.createnanocoin.forge.mixin.plugin.NanoCoinMixinPlugin"
 }

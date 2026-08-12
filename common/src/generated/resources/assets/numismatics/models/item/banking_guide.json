@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "numismatics:item/banking_guide"
+    "layer0": "nanocoin:item/banking_guide"
   }
 }

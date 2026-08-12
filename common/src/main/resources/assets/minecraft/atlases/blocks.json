@@ -2,7 +2,7 @@
   "sources": [
     {
       "type": "single",
-      "resource": "numismatics:entity/tophat"
+      "resource": "nanocoin:entity/tophat"
     }
   ]
 }

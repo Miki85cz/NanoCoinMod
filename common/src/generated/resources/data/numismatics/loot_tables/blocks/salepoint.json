@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "numismatics:salepoint"
+          "name": "nanocoin:salepoint"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "numismatics:blocks/salepoint"
+  "random_sequence": "nanocoin:blocks/salepoint"
 }

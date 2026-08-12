@@ -7,19 +7,19 @@
   },
   "display": {
     "announce_to_chat": false,
-    "background": "numismatics:textures/gui/advancements.png",
+    "background": "nanocoin:textures/gui/advancements.png",
     "description": {
       "color": "#DBA213",
-      "translate": "advancement.numismatics.root.desc"
+      "translate": "advancement.nanocoin.root.desc"
     },
     "frame": "task",
     "hidden": false,
     "icon": {
-      "item": "numismatics:crown"
+      "item": "nanocoin:crown"
     },
     "show_toast": false,
     "title": {
-      "translate": "advancement.numismatics.root"
+      "translate": "advancement.nanocoin.root"
     }
   },
   "requirements": [

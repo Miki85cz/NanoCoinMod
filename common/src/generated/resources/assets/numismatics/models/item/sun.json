@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "numismatics:item/coin/sun"
+    "layer0": "nanocoin:item/coin/sun"
   }
 }

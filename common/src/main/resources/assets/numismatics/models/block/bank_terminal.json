@@ -2,14 +2,14 @@
 	"parent": "block/block",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "numismatics:block/bank_terminal/bank_terminal_drum",
-		"1": "numismatics:block/bank_terminal/bank_terminal_reading_comb",
-		"2": "numismatics:block/bank_terminal/bank_terminal_side",
-		"3": "numismatics:block/bank_terminal/bank_terminal_front",
-		"4": "numismatics:block/bank_terminal/industrial_iron_block_top",
-		"6": "numismatics:block/bank_terminal/bank_terminal_drum_endcap",
-		"7": "numismatics:block/bank_terminal/bank_terminal_back",
-		"particle": "numismatics:block/bank_terminal/bank_terminal_drum"
+		"0": "nanocoin:block/bank_terminal/bank_terminal_drum",
+		"1": "nanocoin:block/bank_terminal/bank_terminal_reading_comb",
+		"2": "nanocoin:block/bank_terminal/bank_terminal_side",
+		"3": "nanocoin:block/bank_terminal/bank_terminal_front",
+		"4": "nanocoin:block/bank_terminal/industrial_iron_block_top",
+		"6": "nanocoin:block/bank_terminal/bank_terminal_drum_endcap",
+		"7": "nanocoin:block/bank_terminal/bank_terminal_back",
+		"particle": "nanocoin:block/bank_terminal/bank_terminal_drum"
 	},
 	"elements": [
 		{

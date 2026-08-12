@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "numismatics:entity/tophat",
-		"particle": "numismatics:entity/tophat"
+		"0": "nanocoin:entity/tophat",
+		"particle": "nanocoin:entity/tophat"
 	},
 	"elements": [
 		{

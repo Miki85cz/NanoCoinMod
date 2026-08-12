@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///andesite_depositor"
+        "recipe": "nanocoin:crafting///andesite_depositor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///andesite_depositor"
+      "nanocoin:crafting///andesite_depositor"
     ]
   },
   "sends_telemetry_event": false

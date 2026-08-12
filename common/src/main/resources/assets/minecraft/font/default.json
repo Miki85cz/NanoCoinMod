@@ -2,7 +2,7 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/spur.png",
+      "file": "nanocoin:item/coin/spur.png",
       "ascent": 8,
       "height": 10,
       "chars": [
@@ -11,7 +11,7 @@
     },
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/bevel.png",
+      "file": "nanocoin:item/coin/bevel.png",
       "ascent": 8,
       "height": 10,
       "chars": [
@@ -20,7 +20,7 @@
     },
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/sprocket.png",
+      "file": "nanocoin:item/coin/sprocket.png",
       "ascent": 8,
       "height": 10,
       "chars": [
@@ -29,7 +29,7 @@
     },
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/cog.png",
+      "file": "nanocoin:item/coin/cog.png",
       "ascent": 8,
       "height": 10,
       "chars": [
@@ -38,7 +38,7 @@
     },
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/crown.png",
+      "file": "nanocoin:item/coin/crown.png",
       "ascent": 8,
       "height": 10,
       "chars": [
@@ -47,7 +47,7 @@
     },
     {
       "type": "bitmap",
-      "file": "numismatics:item/coin/sun.png",
+      "file": "nanocoin:item/coin/sun.png",
       "ascent": 8,
       "height": 10,
       "chars": [

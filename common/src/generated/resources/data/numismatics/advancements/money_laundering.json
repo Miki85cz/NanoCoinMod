@@ -1,16 +1,16 @@
 {
-  "parent": "numismatics:root",
+  "parent": "nanocoin:root",
   "criteria": {
     "0": {
       "conditions": {},
-      "trigger": "numismatics:money_laundering_builtin"
+      "trigger": "nanocoin:money_laundering_builtin"
     }
   },
   "display": {
     "announce_to_chat": true,
     "description": {
       "color": "#DBA213",
-      "translate": "advancement.numismatics.money_laundering.desc"
+      "translate": "advancement.nanocoin.money_laundering.desc"
     },
     "frame": "goal",
     "hidden": true,
@@ -19,7 +19,7 @@
     },
     "show_toast": true,
     "title": {
-      "translate": "advancement.numismatics.money_laundering"
+      "translate": "advancement.nanocoin.money_laundering"
     }
   },
   "requirements": [

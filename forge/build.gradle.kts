@@ -1,5 +1,5 @@
 /*
- * Numismatics
+ * NanoCoin
  * Copyright (c) 2024 The Railways Team
  *
  * This program is free software: you can redistribute it and/or modify
@@ -24,8 +24,8 @@ loom {
     accessWidenerPath = project(":common").loom.accessWidenerPath
 
     forge {
-        mixinConfig("numismatics-common.mixins.json")
-        mixinConfig("numismatics.mixins.json")
+        mixinConfig("nanocoin-common.mixins.json")
+        mixinConfig("nanocoin.mixins.json")
 
         convertAccessWideners = true
         extraAccessWideners.add(loom.accessWidenerPath.get().asFile.name)
@@ -115,7 +115,7 @@ publishMods {
     version.set(project.version.toString())
     changelog = ChangelogText.getChangelogText(rootProject).toString()
     type = STABLE
-    displayName = "Numismatics ${"mod_version"()} Forge ${"minecraft_version"()}"
+    displayName = "NanoCoin ${"mod_version"()} Forge ${"minecraft_version"()}"
     modLoaders.add("forge")
     modLoaders.add("neoforge")
 

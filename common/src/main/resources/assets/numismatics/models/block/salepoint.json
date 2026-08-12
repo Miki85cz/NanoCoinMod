@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "create:block/brass_casing",
-		"1": "numismatics:block/shop/salepoint/brass_casing_xshort",
-		"2": "numismatics:block/shop/salepoint/salepoint_face",
+		"1": "nanocoin:block/shop/salepoint/brass_casing_xshort",
+		"2": "nanocoin:block/shop/salepoint/salepoint_face",
 		"particle": "create:block/brass_casing"
 	},
 	"elements": [

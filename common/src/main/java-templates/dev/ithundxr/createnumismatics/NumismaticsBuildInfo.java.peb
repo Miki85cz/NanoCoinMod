@@ -1,6 +1,6 @@
-package dev.ithundxr.createnumismatics;
+package dev.ithundxr.createnanocoin;
 
-public class NumismaticsBuildInfo {
+public class NanoCoinBuildInfo {
   public static final String VERSION = "{{ version }}";
   public static final String GIT_COMMIT = {{ gitCommit | default("unknown") }};
 }

@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "numismatics:andesite_depositor"
+          "name": "nanocoin:andesite_depositor"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "numismatics:blocks/andesite_depositor"
+  "random_sequence": "nanocoin:blocks/andesite_depositor"
 }

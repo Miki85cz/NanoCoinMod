@@ -1,14 +1,14 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "numismatics:block/shop/register/creative_register_face",
-		"1": "numismatics:block/shop/register/creative_register_reading_comb",
-		"2": "numismatics:block/shop/register/creative_register_side",
-		"3": "numismatics:block/shop/register/creative_casing",
-		"4": "numismatics:block/shop/register/creative_casing_short",
-		"5": "numismatics:block/shop/register/creative_register_back",
-		"6": "numismatics:block/shop/register/creative_register_drum",
-		"7": "numismatics:block/shop/register/creative_register_drum_endcap",
+		"0": "nanocoin:block/shop/register/creative_register_face",
+		"1": "nanocoin:block/shop/register/creative_register_reading_comb",
+		"2": "nanocoin:block/shop/register/creative_register_side",
+		"3": "nanocoin:block/shop/register/creative_casing",
+		"4": "nanocoin:block/shop/register/creative_casing_short",
+		"5": "nanocoin:block/shop/register/creative_register_back",
+		"6": "nanocoin:block/shop/register/creative_register_drum",
+		"7": "nanocoin:block/shop/register/creative_register_drum_endcap",
 		"particle": "create:block/creative_casing"
 	},
 	"elements": [

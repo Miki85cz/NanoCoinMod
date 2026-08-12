@@ -1,5 +1,5 @@
 /*
- * Numismatics
+ * NanoCoin
  * Copyright (c) 2024 The Railways Team
  *
  * This program is free software: you can redistribute it and/or modify
@@ -27,7 +27,7 @@ architectury {
 }
 
 loom {
-    accessWidenerPath = file("src/main/resources/numismatics.accesswidener")
+    accessWidenerPath = file("src/main/resources/nanocoin.accesswidener")
 }
 
 repositories {

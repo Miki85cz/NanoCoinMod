@@ -1,5 +1,5 @@
 /*
- * Numismatics
+ * NanoCoin
  * Copyright (c) 2024 The Railways Team
  *
  * This program is free software: you can redistribute it and/or modify
@@ -29,4 +29,4 @@ include("common")
 include("fabric")
 include("forge")
 
-rootProject.name = "create-numismatics"
+rootProject.name = "create-nanocoin"

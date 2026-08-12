@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "numismatics:bank_terminal"
+          "name": "nanocoin:bank_terminal"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "numismatics:blocks/bank_terminal"
+  "random_sequence": "nanocoin:blocks/bank_terminal"
 }

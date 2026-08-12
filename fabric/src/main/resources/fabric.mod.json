@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
-  "id": "numismatics",
+  "id": "nanocoin",
   "version": "${version}",
-  "name": "Create: Numismatics",
+  "name": "Create: NanoCoin",
   "description": "A visually-pleasing and redstone-integrated Create-styled currency mod",
   "authors": [
     "IThundxr", "Violet", "Pink", "Slimeist", "Razziel"
   ],
   "contact": {
-    "sources": "https://github.com/Layers-of-Railways/CreateNumismatics"
+    "sources": "https://github.com/Layers-of-Railways/CreateNanoCoin"
   },
   "license": "LGPL",
-  "icon": "assets/numismatics/icon.png",
+  "icon": "assets/nanocoin/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.ithundxr.createnumismatics.fabric.NumismaticsImpl"
+      "dev.ithundxr.createnanocoin.fabric.NanoCoinImpl"
     ],
     "client": [
-      "dev.ithundxr.createnumismatics.fabric.NumismaticsClientImpl"
+      "dev.ithundxr.createnanocoin.fabric.NanoCoinClientImpl"
     ],
     "fabric-datagen": [
-      "dev.ithundxr.createnumismatics.fabric.NumismaticsDataFabric"
+      "dev.ithundxr.createnanocoin.fabric.NanoCoinDataFabric"
     ],
     "emi": [
-      "dev.ithundxr.createnumismatics.compat.emi.fabric.NumismaticsEmiPlugin"
+      "dev.ithundxr.createnanocoin.compat.emi.fabric.NanoCoinEmiPlugin"
     ]
   },
   "mixins": [
-    "numismatics.mixins.json",
-    "numismatics-common.mixins.json"
+    "nanocoin.mixins.json",
+    "nanocoin-common.mixins.json"
   ],
   "depends": {
     "minecraft": "${minecraft_version}",

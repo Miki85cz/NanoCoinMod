@@ -1,33 +1,33 @@
 modLoader = "javafml"
 loaderVersion = "[${forge_version},)"
-issueTrackerURL = "https://github.com/Layers-of-Railways/CreateNumismatics/issues"
+issueTrackerURL = "https://github.com/Layers-of-Railways/CreateNanoCoin/issues"
 license = "LGPL"
 
 [[mods]]
-modId = "numismatics"
+modId = "nanocoin"
 version = "${version}"
-displayName = "Create: Numismatics"
+displayName = "Create: NanoCoin"
 authors = "IThundxr, Violet, Pink, Slimeist, Razziel"
 description = '''
 A visually-pleasing and redstone-integrated Create-styled currency mod
 '''
 logoFile = "icon.png"
 
-[[dependencies.numismatics]]
+[[dependencies.nanocoin]]
 modId = "forge"
 mandatory = true
 versionRange = "[${forge_version},)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.numismatics]]
+[[dependencies.nanocoin]]
 modId = "minecraft"
 mandatory = true
 versionRange = "[${minecraft_version}]"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.numismatics]]
+[[dependencies.nanocoin]]
 modId="create"
 mandatory=true
 versionRange="[${create_forge_version},)"

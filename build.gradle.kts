@@ -1,5 +1,5 @@
 /*
- * Numismatics
+ * NanoCoin
  * Copyright (c) 2024-2025 The Railways Team
  *
  * This program is free software: you can redistribute it and/or modify
@@ -34,7 +34,7 @@ plugins {
     id("org.jetbrains.gradle.plugin.idea-ext") version "1.1.8" // https://github.com/JetBrains/gradle-idea-ext-plugin
 }
 
-println("Numismatics v${"mod_version"()}")
+println("NanoCoin v${"mod_version"()}")
 
 val isRelease = System.getenv("RELEASE_BUILD")?.toBoolean() ?: false
 val buildNumber = System.getenv("GITHUB_RUN_NUMBER")?.toInt()
@@ -126,7 +126,7 @@ subprojects {
                 maven {
                     url = uri("https://maven.ithundxr.dev/${maven}")
                     credentials {
-                        username = "numismatics-github"
+                        username = "nanocoin-github"
                         password = mavenToken
                     }
                 }
@@ -244,7 +244,7 @@ fun hasUnstaged(): Boolean {
     }
 }
 
-tasks.create("numismaticsPublish") {
+tasks.create("nanocoinPublish") {
     when (val platform = System.getenv("PLATFORM")) {
         "both" -> {
             dependsOn(tasks.build, ":fabric:publish", ":forge:publish", ":common:publish", ":fabric:publishMods", ":forge:publishMods")

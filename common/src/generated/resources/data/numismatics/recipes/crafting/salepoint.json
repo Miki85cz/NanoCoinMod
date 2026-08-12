@@ -12,7 +12,7 @@
       "item": "create:placard"
     },
     "v": {
-      "item": "numismatics:vendor"
+      "item": "nanocoin:vendor"
     }
   },
   "pattern": [
@@ -21,7 +21,7 @@
     " @ "
   ],
   "result": {
-    "item": "numismatics:salepoint"
+    "item": "nanocoin:salepoint"
   },
   "show_notification": true
 }

@@ -6,10 +6,10 @@
       "item": "create:andesite_casing"
     },
     {
-      "tag": "numismatics:internal/plates/iron_plates"
+      "tag": "nanocoin:internal/plates/iron_plates"
     }
   ],
   "result": {
-    "item": "numismatics:andesite_depositor"
+    "item": "nanocoin:andesite_depositor"
   }
 }

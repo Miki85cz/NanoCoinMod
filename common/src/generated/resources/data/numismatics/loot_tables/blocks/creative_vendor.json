@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "numismatics:creative_vendor"
+          "name": "nanocoin:creative_vendor"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "numismatics:blocks/creative_vendor"
+  "random_sequence": "nanocoin:blocks/creative_vendor"
 }

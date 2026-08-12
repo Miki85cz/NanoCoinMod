@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "numismatics:andesite_depositor",
-    "numismatics:brass_depositor"
+    "nanocoin:andesite_depositor",
+    "nanocoin:brass_depositor"
   ]
 }

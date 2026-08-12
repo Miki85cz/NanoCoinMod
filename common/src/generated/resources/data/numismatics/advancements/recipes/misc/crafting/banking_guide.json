@@ -6,7 +6,7 @@
         "items": [
           {
             "items": [
-              "numismatics:cog"
+              "nanocoin:cog"
             ]
           }
         ]
@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///banking_guide"
+        "recipe": "nanocoin:crafting///banking_guide"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///banking_guide"
+      "nanocoin:crafting///banking_guide"
     ]
   },
   "sends_telemetry_event": false

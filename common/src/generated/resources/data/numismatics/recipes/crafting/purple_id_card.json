@@ -3,16 +3,16 @@
   "category": "misc",
   "key": {
     ",": {
-      "tag": "numismatics:internal/nuggets/brass_nuggets"
+      "tag": "nanocoin:internal/nuggets/brass_nuggets"
     },
     "-": {
       "item": "minecraft:paper"
     },
     "/": {
-      "tag": "numismatics:internal/dyes/purple_dyes"
+      "tag": "nanocoin:internal/dyes/purple_dyes"
     },
     "_": {
-      "tag": "numismatics:internal/plates/iron_plates"
+      "tag": "nanocoin:internal/plates/iron_plates"
     }
   },
   "pattern": [
@@ -20,7 +20,7 @@
     "_-,"
   ],
   "result": {
-    "item": "numismatics:purple_id_card"
+    "item": "nanocoin:purple_id_card"
   },
   "show_notification": true
 }

@@ -1,21 +1,21 @@
 {
   "replace": false,
   "values": [
-    "numismatics:white_id_card",
-    "numismatics:orange_id_card",
-    "numismatics:magenta_id_card",
-    "numismatics:light_blue_id_card",
-    "numismatics:yellow_id_card",
-    "numismatics:lime_id_card",
-    "numismatics:pink_id_card",
-    "numismatics:gray_id_card",
-    "numismatics:light_gray_id_card",
-    "numismatics:cyan_id_card",
-    "numismatics:purple_id_card",
-    "numismatics:blue_id_card",
-    "numismatics:brown_id_card",
-    "numismatics:green_id_card",
-    "numismatics:red_id_card",
-    "numismatics:black_id_card"
+    "nanocoin:white_id_card",
+    "nanocoin:orange_id_card",
+    "nanocoin:magenta_id_card",
+    "nanocoin:light_blue_id_card",
+    "nanocoin:yellow_id_card",
+    "nanocoin:lime_id_card",
+    "nanocoin:pink_id_card",
+    "nanocoin:gray_id_card",
+    "nanocoin:light_gray_id_card",
+    "nanocoin:cyan_id_card",
+    "nanocoin:purple_id_card",
+    "nanocoin:blue_id_card",
+    "nanocoin:brown_id_card",
+    "nanocoin:green_id_card",
+    "nanocoin:red_id_card",
+    "nanocoin:black_id_card"
   ]
 }

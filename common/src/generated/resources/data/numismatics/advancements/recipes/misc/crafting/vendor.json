@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "numismatics:crafting///vendor"
+        "recipe": "nanocoin:crafting///vendor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "numismatics:crafting///vendor"
+      "nanocoin:crafting///vendor"
     ]
   },
   "sends_telemetry_event": false
